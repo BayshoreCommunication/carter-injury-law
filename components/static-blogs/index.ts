@@ -79,6 +79,9 @@ import WhatHappensWhenAPedestrianIsHitInACrosswalkInFlorida, {
 import TBoneCrashesInFloridaCommonInjuriesAndLegalOptions, {
   tBoneCrashesInFloridaCommonInjuriesAndLegalOptions,
 } from "./blogs/t-bone-crashes-in-florida-common-injuries-and-legal-options";
+import WhenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim, {
+  whenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim,
+} from "./blogs/when-does-a-medication-error-become-a-florida-malpractice-claim";
 
 const staticBlogPostsUnsorted = [
   howAccidentScenePhotosCanStrengthen,
@@ -108,6 +111,7 @@ const staticBlogPostsUnsorted = [
   hospitalNegligenceVsMedicalMalpracticeInFlorida,
   whatHappensWhenAPedestrianIsHitInACrosswalkInFlorida,
   tBoneCrashesInFloridaCommonInjuriesAndLegalOptions,
+  whenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim,
 ];
 
 export const staticBlogPosts = [...staticBlogPostsUnsorted].sort(
@@ -168,6 +172,8 @@ export const staticBlogComponents = {
     WhatHappensWhenAPedestrianIsHitInACrosswalkInFlorida,
   [tBoneCrashesInFloridaCommonInjuriesAndLegalOptions.slug]:
     TBoneCrashesInFloridaCommonInjuriesAndLegalOptions,
+  [whenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim.slug]:
+    WhenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim,
 };
 
 export function getStaticBlogBySlug(slug: string) {
