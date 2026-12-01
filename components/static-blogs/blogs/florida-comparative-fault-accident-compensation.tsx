@@ -308,7 +308,7 @@ export default function FloridaComparativeFaultAccidentCompensation() {
         future need. Related issues, such as delayed pain after a crash, must be
         documented early so the insurance company cannot minimize your damages.
         For Tampa crash claims, see how our{" "}
-        <Link href="/car-accident-lawyer-in-tampa">
+        <Link href="/areas-of-practice/car-accidents">
           Tampa car accident lawyer
         </Link>{" "}
         page explains injury claim strategy.

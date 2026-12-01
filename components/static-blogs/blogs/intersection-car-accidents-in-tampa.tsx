@@ -386,7 +386,7 @@ export default function IntersectionCarAccidentsInTampa() {
         </p>
         <p className="!mb-0 !text-white">
           You can also review how a{" "}
-          <Link href="/car-accident-lawyer-in-tampa" className="font-bold">
+          <Link href="/areas-of-practice/car-accidents" className="font-bold">
             Tampa car accident lawyer
           </Link>{" "}
           evaluates injury claims after serious collisions.

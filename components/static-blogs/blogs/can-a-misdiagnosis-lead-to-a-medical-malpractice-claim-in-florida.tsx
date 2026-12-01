@@ -769,7 +769,7 @@ export default function CanAMisdiagnosisLeadToAMedicalMalpracticeClaimInFlorida(
             <span className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#EC1D21]" />
             <span>
               <Link
-                href="/wrongful-death-Lawyer-in-tampa"
+                href="/areas-of-practice/wrongful-death-lawyer"
                 className="font-semibold text-[#EC1D21] hover:underline"
               >
                 Wrongful death

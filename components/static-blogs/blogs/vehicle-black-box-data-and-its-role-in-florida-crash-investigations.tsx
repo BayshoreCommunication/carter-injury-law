@@ -238,7 +238,7 @@ export default function VehicleBlackBoxDataAndItsRoleInFloridaCrashInvestigation
         ignition cycles. In some models, new data can overwrite crash records within
         days. This is why contacting a Tampa car accident attorney immediately
         after your crash is the best strategy. Learn more about your options on our{" "}
-        <Link href="/car-accident-lawyer-in-tampa" className="font-semibold text-[#EC1D21] hover:underline">
+        <Link href="/areas-of-practice/car-accidents" className="font-semibold text-[#EC1D21] hover:underline">
           Tampa Bay Car Accidents Lawyer page
         </Link>.
       </p>
@@ -408,7 +408,7 @@ export default function VehicleBlackBoxDataAndItsRoleInFloridaCrashInvestigation
       </p>
       <p>
         If you were in a truck or commercial vehicle crash, visit our{" "}
-        <Link href="/florida-truck-accident" className="font-semibold text-[#EC1D21] hover:underline">
+        <Link href="/areas-of-practice/semi-truck-and-trucking-accidents" className="font-semibold text-[#EC1D21] hover:underline">
           Tampa Bay Truck Accident Lawyer page
         </Link>{" "}
         for more on commercial EDR evidence.

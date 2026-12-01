@@ -324,7 +324,7 @@ export default function WhatHappensAfterANighttimeCarAccidetInFlorida() {
         </p>
         <p className="!mb-0 !text-white">
           For local claim strategy, see how our{" "}
-          <Link href="/car-accident-lawyer-in-tampa" className="font-bold">
+          <Link href="/areas-of-practice/car-accidents" className="font-bold">
             Tampa car accident lawyer
           </Link>{" "}
           page explains evidence and insurance disputes after a crash.

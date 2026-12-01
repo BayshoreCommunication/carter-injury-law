@@ -422,7 +422,7 @@ export default function ParkingLotAccidentsInFloridaWhoIsResponsibleForYourInjur
         </ExternalLink>
         , and a{" "}
         <Link
-          href="/car-accident-lawyer-in-tampa"
+          href="/areas-of-practice/car-accidents"
           className="font-semibold text-[#EC1D21] hover:underline"
         >
           Tampa Bay parking lot

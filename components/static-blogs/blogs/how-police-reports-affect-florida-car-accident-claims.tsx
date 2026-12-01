@@ -642,7 +642,7 @@ export default function HowPoliceReportsAffectFloridaCarAccidentClaims() {
       <p className="text-justify leading-relaxed text-gray-700 md:text-left">
         This shows up constantly in{" "}
         <Link
-          href="/car-accident-lawyer-in-tampa"
+          href="/areas-of-practice/car-accidents"
           className="font-semibold text-[#EC1D21] hover:underline"
         >
           Tampa Bay car accident cases

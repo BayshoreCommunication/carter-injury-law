@@ -274,7 +274,7 @@ export default function HowAccidentScenePhotosCanStrengthen() {
       </p>
       <p>
         If you were hurt in the Tampa Bay area, Carter Injury Law's{" "}
-        <Link href="/car-accident-lawyer-in-tampa">auto accident team</Link> can
+        <Link href="/areas-of-practice/car-accidents">auto accident team</Link> can
         review what your specific claim needs to preserve.
       </p>
 

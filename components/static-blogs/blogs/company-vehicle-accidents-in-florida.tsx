@@ -244,7 +244,7 @@ export default function CompanyVehicleAccidentsInFlorida() {
 
       <p>
         Also read:{" "}
-        <Link href="/car-accident-lawyer-in-tampa">
+        <Link href="/areas-of-practice/car-accidents">
           how an experienced Tampa car accident lawyer evaluates cases
         </Link>{" "}
         to help determine whether the driver's actions were truly work-related.
@@ -335,7 +335,7 @@ export default function CompanyVehicleAccidentsInFlorida() {
         insurance companies is that they often move quickly to settle before you
         can uncover these regulatory violations. Learn more about these disputes
         on our{" "}
-        <Link href="/florida-truck-accident">Florida truck accident</Link>{" "}
+        <Link href="/areas-of-practice/semi-truck-and-trucking-accidents">Florida truck accident</Link>{" "}
         resource page.
       </p>
 
@@ -363,7 +363,7 @@ export default function CompanyVehicleAccidentsInFlorida() {
         Waiting too long is one of the five costly mistakes to avoid after a
         crash that can strip you of your right to immediate medical funding. If
         the crash happened in Pinellas County, our{" "}
-        <Link href="/auto-accident-attorney-in-largo">
+        <Link href="/areas-of-practice/auto-accidents">
           Largo auto accident attorney
         </Link>{" "}
         page explains how early documentation can protect your claim.
