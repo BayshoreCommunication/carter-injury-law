@@ -12,7 +12,7 @@ const PracticeAreaSidebarCard = ({ allServiceData }) => {
   const pathname = usePathname();
 
   return (
-    <div>
+    <div className="lg:sticky lg:top-28">
       {/* Practice Areas Section */}
       <div className="w-full flex flex-col gap-6 md:gap-10">
         <div className="shadow-[0_0_30px_rgba(0,0,0,0.3)] p-5 lg:p-8">
@@ -54,7 +54,7 @@ const PracticeAreaSidebarCard = ({ allServiceData }) => {
             <h4 className="pb-1 lg:pb-3 mb-1 lg:mb-3  border-b-2 border-gray-500 uppercase font-semibold text-xl lg:text-2xl">
               PRACTICE AREAS
             </h4>
-            <div className="flex flex-col h-[100%] md:h-[1600px] overflow-y-scroll overflow-x-hidden md:block">
+            <div className="flex flex-col max-h-[calc(100vh-22rem)] min-h-[320px] overflow-y-auto overflow-x-hidden">
               {allServiceData.map((service, index) => (
                 <Link
                   href={`/areas-of-practice/${service.slug}`}

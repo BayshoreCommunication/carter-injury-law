@@ -1484,143 +1484,20 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     icon: "/assets/servicepage/icon/car-icon.png",
     title: "Car Accidents",
     slug: "car-accidents",
-    image: "/assets/servicepage/auto-accidents/car-accidents.jpg",
-    metaDescription: `A car accident claim is a legal process that allows you to seek compensation if you've been injured in a crash due to another driver’s negligence. This can include rear-end collisions, intersection accidents, distracted driving incidents, and more. Under Florida law, accident victims have the right to pursue damages to cover medical bills, lost wages, property damage, even pain and suffering. In Florida, car accident claims operate under a “no-fault” system, meaning each driver’s own insurance typically covers initial medical expenses.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Car Accidents
-  
-    </h1>
-
-   
-    <img
-      src="/assets/servicepage/auto-accidents/car-accidents.jpg"
-      alt="Car Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A car accident claim is a legal process that allows you to seek compensation if you've been injured in a crash due to another driver’s negligence. This can include rear-end collisions, intersection accidents, distracted driving incidents, and more. Under Florida law, accident victims have the right to pursue damages to cover medical bills, lost wages, property damage, even pain and suffering. In Florida, car accident claims operate under a “no-fault” system, meaning each driver’s own insurance typically covers initial medical expenses.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  
-    <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-          Filing a claim after a car accident ensures you have a chance to cover critical expenses like medical treatment, rehab, lost wages, and any necessary adjustments to your lifestyle or work. Without legal action, victims may be stuck with large out-of-pocket costs.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Navigating insurance claims alone can leave you vulnerable to minimized payouts or denied claims. In Florida, there’s a statute of limitations of four years for car accident claims; if missed, this could mean forfeiting the right to pursue compensation altogether.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-            We gather evidence, negotiate with insurance companies, and handle every detail so you can focus on healing.
-        </li>
-
-        <li>
-            At Carter Injury Law, we work on a contingency basis, which means no fees unless we recover compensation for you.
-        </li>
-
-        <li>
-            As part of the Tampa community, we bring an understanding of the local courts, insurance companies, and judges, giving your case the local advantage it deserves.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/car-accidents/car-accident-claims-tampa-florida-carter-injury-law.webp",
+    metaDescription: `Carter Injury Law handles Tampa car accident claims involving serious injuries, medical expenses, lost income, liability disputes and insurance issues.`,
+    details: ``,
   },
 
   {
     icon: "/assets/servicepage/icon/motorcycle-icon.png",
     title: "Motorcycle Accidents",
     slug: "motorcycle-accidents",
-    image: "/assets/servicepage/auto-accidents/motorcycle-accidents.jpg",
-    metaDescription: `A motorcycle accident claim allows injured riders to seek compensation when harmed in a crash due to another party’s negligence. Since motorcycles provide limited protection, these accidents often result in severe injuries, such as broken bones or spinal cord damage. In Florida, riders can pursue compensation for medical bills, lost wages, trauma, and affliction. Unlike car accidents, motorcycle accidents are not covered by Florida’s “no-fault” insurance laws, so riders are not required to carry personal injury protection (PIP) coverage.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Motorcycle Accidents
-  
-    </h1>
-
-    
-    <img
-      src="/assets/servicepage/auto-accidents/motorcycle-accidents.jpg"
-      alt="Motorcycle Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A motorcycle accident claim allows injured riders to seek compensation when harmed in a crash due to another party’s negligence. Since motorcycles provide limited protection, these accidents often result in severe injuries, such as broken bones or spinal cord damage. In Florida, riders can pursue compensation for medical bills, lost wages, trauma, and affliction. Unlike car accidents, motorcycle accidents are not covered by Florida’s “no-fault” insurance laws, so riders are not required to carry personal injury protection (PIP) coverage.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-          Filing a claim can help motorcycle accident victims cover extensive medical costs, lost wages, and ongoing care needs that are often necessary after a severe crash. Motorcycle riders, in particular, may face an uphill battle in obtaining fair compensation due to biases against riders in court and with insurance companies.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Without an attorney, motorcycle accident victims may find themselves fighting against insurance companies that often try to shift blame onto riders or offer low settlements. Additionally, in Florida, you have a statute of limitations of four years from the date of the accident to file a claim. Missing this deadline can mean losing out on compensation entirely.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-            Carter Injury Law understands the unique challenges motorcycle accident victims face and knows how to counter insurance companies’ tactics to ensure your rights are fully represented.
-        </li>
-
-        <li>
-            As a firm rooted in Florida, we have an in-depth understanding of local biases and legal standards, giving you an edge when it comes to obtaining fair compensation.
-        </li>
-
-        <li>
-            With Carter Injury Law, there are no fees unless we win your case. Our goal is to ease your financial burden so you can focus on recovery. Contact us for a free consultation and find out how we can assist you in your recovery journey.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/motorcycle-accidents/motorcycle-accident-claims-tampa-florida-carter-law.webp",
+    metaDescription: `Carter Injury Law handles motorcycle accident claims in Tampa, assisting injured riders with insurance disputes, documentation, and compensation claims.`,
+    details: ``,
   },
 
   {

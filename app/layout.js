@@ -83,7 +83,7 @@ export default function RootLayout({ children }) {
 
       <body className={montserrat.className}>
         <Providers>
-          <div className="overflow-x-hidden text-black bg-white">
+          <div className="overflow-x-clip text-black bg-white">
             <MainNavbar />
             <BlogPopupDesign />
             {children}
