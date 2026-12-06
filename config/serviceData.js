@@ -349,66 +349,10 @@ export const allServiceData = [
     icon: "/assets/servicepage/icon/truck-icon-2.png",
     title: "Delivery Truck Accidents",
     slug: "delivery-truck-accidents",
-    image: "/assets/servicepage/auto-accidents/delivery-truck-accidents.jpg",
-    metaDescription: `Delivery truck accidents can occur when large commercial vehicles are involved in collisions while transporting goods. These accidents may involve trucks delivering to businesses, homes, or distribution centers, and they can result in serious injuries due to the size and weight of the vehicle. If you’ve been injured in a delivery truck accident, Florida law allows you to seek compensation if the accident was caused by negligence, whether it’s due to driver error, maintenance issues, or improperly secured cargo.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-      <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-      Delivery Truck Accidents
-
-      </h1>
-
-      <img
-        src="/assets/servicepage/auto-accidents/delivery-truck-accidents.jpg"
-        alt="Delivery Truck Accidents"
-        className="w-full py-3"
-      />
-
-      <p className="text-base md:text-lg">
-          Delivery truck accidents can occur when large commercial vehicles are involved in collisions while transporting goods. These accidents may involve trucks delivering to businesses, homes, or distribution centers, and they can result in serious injuries due to the size and weight of the vehicle. If you’ve been injured in a delivery truck accident, Florida law allows you to seek compensation if the accident was caused by negligence, whether it’s due to driver error, maintenance issues, or improperly secured cargo.
-      </p>
-
-      <p class="text-base md:text-lg font-bold mb-1 pl-0">
-          Who Should File a Claim and Why Having an Attorney Is Essential
-      </p>
-
-    <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-            <span class="font-bold">
-                Benefits of Filing:
-            </span>
-            Victims of delivery truck accidents can recover compensation for medical expenses, lost wages, pain and suffering, and property damage. Filing a claim can help you address the financial burden that comes with recovery, as well as bring accountability to the parties responsible for the accident. Whether the injury is temporary or permanent, seeking legal action ensures that you get the compensation you need to rebuild your life.
-        </li>
-
-        <li>
-            <span class="font-bold">
-                Consequences Without Representation:
-            </span>
-             Without legal representation, securing fair compensation for delivery truck accident victims can be challenging. Insurance companies often attempt to minimize settlements, and in complex cases involving multiple liable parties, it can be difficult for victims to prove fault. Without an experienced attorney, victims may face difficulties in gathering evidence and understanding their rights, leaving them vulnerable to inadequate settlements that do not cover the full scope of their damages.
-        </li>
-      </ul>
-    </p>
-
-     <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Carter Injury Law: Committed to Securing the Justice You Deserve
-      </p>
-
-        <ul class="list-disc text-base md:text-lg pl-0">
-          <li>
-             We have the expertise to investigate delivery truck accidents thoroughly, identifying all parties at fault, including the driver, the trucking company, or even the manufacturer of faulty equipment.
-          </li>
-
-          <li>
-              We negotiate aggressively with insurance companies to ensure that your compensation reflects the true costs of your injuries, including medical expenses, lost wages, and pain and suffering.
-          </li>
-
-          <li>
-              In Florida, you have up to two years from the accident date to file a claim. We act quickly to ensure that your case is handled efficiently and that your rights are protected from the outset.
-          </li>
-        </ul>
-      </p>
-  </div>
-  `,
+    image:
+      "/assets/areas-of-practice/delivery-truck-accidents/delivery-truck-accident-claims-tampa-florida.webp",
+    metaDescription: `Carter Injury Law stands with crash victims in Tampa delivery truck lawsuits, addressing employer accountability, commercial coverage and lost wages.`,
+    details: ``,
   },
 
   {
@@ -1574,71 +1518,10 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     icon: "/assets/servicepage/icon/bicycle-icon.png",
     title: "Scooter Accidents",
     slug: "scooter-accidents",
-    image: "/assets/servicepage/auto-accidents/scooter-accidents.jpg",
-    metaDescription: `A scooter accident claim allows victims to seek compensation for injuries from accidents involving motorized, e-scooters, or traditional scooters. These accidents often result from hazardous road conditions, driver negligence, or scooter malfunctions, leading to serious injuries like fractures, concussions, or spinal damage. As scooters are commonly used in urban areas and busy streets, the risk of accidents is higher, making it crucial for victims to understand their rights to compensation.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Scooter Accidents
-  
-    </h1>
-
-    
-    <img
-      src="/assets/servicepage/auto-accidents/scooter-accidents.jpg"
-      alt="Scooter Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A scooter accident claim allows victims to seek compensation for injuries from accidents involving motorized, e-scooters, or traditional scooters. These accidents often result from hazardous road conditions, driver negligence, or scooter malfunctions, leading to serious injuries like fractures, concussions, or spinal damage. As scooters are commonly used in urban areas and busy streets, the risk of accidents is higher, making it crucial for victims to understand their rights to compensation.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Individuals who suffer injuries in scooter accidents, including riders, pedestrians, and other vehicle operators, can file a claim. Whether you’re involved in an accident as a rider of a scooter or another party involved in the crash, it’s important to pursue a claim to cover medical bills, distress and discomfort, and any long-term care needed due to your injuries.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-           Scooter accident claims often involve various complexities, such as disputes over fault, lack of evidence, or insurance issues. Without experienced legal counsel, victims may find themselves facing tough negotiations with insurance companies or unable to identify all responsible parties. Florida’s statute of limitations for personal injury claims is four years, but it's important to get started as soon as possible to protect your rights.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           We work quickly to gather all the evidence you need to prove your case, from accident reports to surveillance footage and witness testimonies. Our team will ensure that every detail is accounted for to strengthen your claim.
-        </li>
-
-        <li>
-            We are experienced in dealing with the unique challenges of scooter accident cases. Our team knows how to handle disputes over liability, negotiate with insurance companies, and represent you in court if necessary, ensuring you receive fair compensation.
-        </li>
-
-        <li>
-            We don’t charge you unless we win your case. Reach out to us for a free consultation to discuss how we can help you after a scooter accident.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/scooter-accidents/scooter-accident-claims-tampa-florida-carter-law.webp",
+    metaDescription: `Carter Injury Law handles scooter accident claims in Tampa, addressing third-party liability, insurance coverage and lost wages.`,
+    details: ``,
   },
 
   //Premises Liability
