@@ -1505,71 +1505,9 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Semi-Truck and Trucking Accidents",
     slug: "semi-truck-and-trucking-accidents",
     image:
-      "/assets/servicepage/auto-accidents/semi-truck-and-trucking-accidents.jpg",
-    metaDescription: `A semi-truck accident claim allows victims to seek compensation for injuries caused by negligence from a truck driver, trucking company, or related parties. Given the size and weight of commercial trucks, these accidents often result in catastrophic injuries or fatalities. Florida law mandates strict federal and state regulations for commercial trucks, including limits on driving hours, vehicle maintenance, and cargo safety.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Semi-Truck and Trucking Accidents
-  
-    </h1>
-
-     
-    <img
-      src="/assets/servicepage/auto-accidents/semi-truck-and-trucking-accidents.jpg"
-      alt="Semi-Truck and Trucking Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A semi-truck accident claim allows victims to seek compensation for injuries caused by negligence from a truck driver, trucking company, or related parties. Given the size and weight of commercial trucks, these accidents often result in catastrophic injuries or fatalities. Florida law mandates strict federal and state regulations for commercial trucks, including limits on driving hours, vehicle maintenance, and cargo safety.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-          Filing a claim enables accident victims to recover compensation for medical costs, ongoing care, lost income, and other losses resulting from the accident. These claims are critical for victims facing life-changing injuries or families dealing with the loss of a loved one due to a trucking accident.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Trucking companies and their insurance companies often have extensive legal resources aimed at minimizing payouts or shifting blame. Attempting to negotiate without an attorney can lead to low settlements or outright claim denials. In Florida, the statute of limitations for filing a trucking accident claim is generally four years, but starting early is essential due to the complexities involved in gathering evidence from trucking companies.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law is well-versed in the federal and state regulations governing commercial trucks. We’ll investigate the accident thoroughly, examining driver logs, maintenance records, and more to build a strong case on your behalf.
-        </li>
-
-        <li>
-            Our firm knows how to gather crucial evidence and call upon expert witnesses to establish liability and prove the full impact of your injuries. With our experience in Florida courts, we tailor our approach to meet local standards and expectations.
-        </li>
-
-        <li>
-            At Carter Injury Law, we work on a contingency basis, meaning you pay nothing unless we recover compensation for you. Contact us for a free consultation, and let us help you navigate the path to justice and recovery.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+      "/assets/areas-of-practice/semi-truck-and-trucking-accidents/semi-truck-and-trucking-accident-claims-tampa-fl.webp",
+    metaDescription: `Carter Injury Law handles Tampa semi-truck accident cases involving driver negligence, trucking company liability and serious collision injuries.`,
+    details: ``,
   },
 
   {
