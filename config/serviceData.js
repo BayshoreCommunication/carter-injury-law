@@ -1514,213 +1514,30 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     icon: "/assets/servicepage/icon/bicycle-icon.png",
     title: "Bicycle Accidents",
     slug: "bicycle-accidents",
-    image: "/assets/servicepage/auto-accidents/bicycle-accidents.jpg",
-    metaDescription: `A bicycle accident claim allows injured cyclists to seek compensation when they’re hurt due to someone else’s negligence, whether by a motorist, pedestrian, or unsafe road conditions. Bicyclists are especially vulnerable on the road, and even minor accidents can lead to serious injuries like fractures, head trauma, and spinal fractures. In Florida, cyclists have the same rights as drivers and can pursue compensation for damages when another party is at fault.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Bicycle Accidents
-  
-    </h1>
-
-     
-    <img
-      src="/assets/servicepage/auto-accidents/bicycle-accidents.jpg"
-      alt="Bicycle Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A bicycle accident claim allows injured cyclists to seek compensation when they’re hurt due to someone else’s negligence, whether by a motorist, pedestrian, or unsafe road conditions. Bicyclists are especially vulnerable on the road, and even minor accidents can lead to serious injuries like fractures, head trauma, and spinal fractures. In Florida, cyclists have the same rights as drivers and can pursue compensation for damages when another party is at fault.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Filing a claim allows cyclists to cover their medical expenses, lost wages, and other costs resulting from the accident. Many cyclists also need financial support for long-term care or rehabilitation, especially in cases of severe injury.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Insurance companies often minimize bicycle accident claims or try to blame cyclists for the accident. Without a knowledgeable attorney, cyclists risk receiving low settlements or facing claim denials. Additionally, Florida has a four-year statute of limitations for bicycle accident claims, so filing promptly is essential to preserving your right to compensation.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law will investigate every aspect of your accident, from securing video footage to gathering witness statements and working with accident reconstruction experts, to ensure the strongest case possible.
-        </li>
-
-        <li>
-            With our extensive knowledge of Florida’s laws and local court systems, we’re equipped to navigate the complexities of bicycle accident cases, protecting your rights at every step.
-        </li>
-
-        <li>
-            We work on a contingency fee basis, meaning you only pay if we win your case. Reach out to us for a free consultation and find out how we can support you in your recovery.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/bicycle-accidents/bicycle-accident-claims-tampa-florida-carter-law.webp",
+    metaDescription: `Injured cyclists in Tampa deserve fair compensation. Carter Injury Law fights for maximum recovery after bicycle accidents with free case evaluation.`,
+    details: ``,
   },
 
   {
     icon: "/assets/servicepage/icon/pedestrian-icon.png",
     title: "Pedestrian Accidents",
     slug: "pedestrian-accidents",
-    image: "/assets/servicepage/auto-accidents/pedestrian-accidents.jpg",
-    metaDescription: `A pedestrian accident claim is a legal pathway for individuals who have been hit by a vehicle while on foot to seek compensation for their injuries. Pedestrians are especially vulnerable in collisions with cars, trucks, and motorcycles, often resulting in severe injuries such as fractures, traumatic brain injuries, and back injuries. Florida law holds drivers accountable when they fail to yield or drive responsibly, putting pedestrians at risk.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Pedestrian Accidents
-  
-    </h1>
-
-     
-    <img
-      src="/assets/servicepage/auto-accidents/pedestrian-accidents.jpg"
-      alt="Pedestrian Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A pedestrian accident claim is a legal pathway for individuals who have been hit by a vehicle while on foot to seek compensation for their injuries. Pedestrians are especially vulnerable in collisions with cars, trucks, and motorcycles, often resulting in severe injuries such as fractures, traumatic brain injuries, and back injuries. Florida law holds drivers accountable when they fail to yield or drive responsibly, putting pedestrians at risk.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Filing a claim enables injured pedestrians to recover compensation for costly medical treatments, ongoing therapy, lost earnings, and other expenses stemming from the accident. For those with significant or life-altering injuries, a claim can help provide the support needed for long-term care.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Insurance companies often attempt to downplay or reject pedestrian accident claims, blaming pedestrians or minimizing injuries to avoid paying fair compensation. Without legal representation, pedestrians may face low settlements or no recovery at all. Florida has a four-year statute of limitations for pedestrian accident claims, making it crucial to act quickly to safeguard your right to compensation.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law conducts thorough investigations, gathering evidence such as witness statements, surveillance footage, and expert opinions to build a solid case and prove liability.
-        </li>
-
-        <li>
-            As a firm rooted in Florida, we understand the unique challenges pedestrians face on Florida roads. We leverage our experience with local laws and courts to navigate these claims effectively, maximizing your compensation.
-        </li>
-
-        <li>
-            We operate on a no-fee-unless-we-win basis, meaning you won’t pay unless we successfully recover damages for you. Contact Carter Injury Law for a free consultation, and let us guide you on the path to justice.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/pedestrian-accidents/pedestrian-accident-claims-tampa-crosswalk-carter-law.webp",
+    metaDescription: `A pedestrian accident can disrupt every part of life. Carter Injury Law helps injured pedestrians in Tampa pursue compensation with a free case evaluation.`,
+    details: ``,
   },
 
   {
     icon: "/assets/servicepage/icon/golf-cart-accidents.png",
     title: "Golf Cart Accidents",
     slug: "golf-cart-accidents",
-    image: "/assets/servicepage/auto-accidents/golf-cart-accident.jpg",
-    metaDescription: `A golf cart accident claim allows victims to seek compensation for injuries from collisions or mishaps involving golf carts, commonly found in Florida’s neighborhoods, golf courses, and resorts. Despite their appearance, golf carts can reach dangerous speeds, causing injuries like fractures, head trauma, and soft tissue damage. Florida law classifies golf carts under certain vehicle codes, enabling victims to pursue compensation for medical bills, lost wages, and other losses due to negligence or unsafe conditions.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Golf Cart Accidents
-  
-    </h1>
-
-     
-    <img
-      src="/assets/servicepage/auto-accidents/golf-cart-accident.jpg"
-      alt="Golf Cart Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A golf cart accident claim allows victims to seek compensation for injuries from collisions or mishaps involving golf carts, commonly found in Florida’s neighborhoods, golf courses, and resorts. Despite their appearance, golf carts can reach dangerous speeds, causing injuries like fractures, head trauma, and soft tissue damage. Florida law classifies golf carts under certain vehicle codes, enabling victims to pursue compensation for medical bills, lost wages, and other losses due to negligence or unsafe conditions.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Individuals who suffer serious injuries from a golf cart accident, either as passengers, pedestrians, or drivers, can file a claim to cover medical expenses, ongoing treatments, and compensation for emotional and physical toll. These claims can be critical for individuals who need financial support to recover fully.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-          Golf cart accidents may involve unique legal complexities, such as determining vehicle liability, assessing negligence in shared spaces, or facing property management companies with experienced legal teams. Without an attorney, victims risk having their claims minimized or dismissed. In Florida, the statute of limitations for such claims is generally four years, so it’s essential to start the process early.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law has extensive experience handling unique accident claims, including golf cart incidents. We’ll work diligently to collect evidence, interview witnesses, and examine local ordinances or community policies that may affect liability.
-        </li>
-
-        <li>
-            As your local firm, we understand the specific challenges of golf cart cases and are committed to standing by our clients throughout the process, ensuring they receive the compensation they deserve.
-        </li>
-
-        <li>
-            At Carter Injury Law, we only get paid if you do. Reach out today for a free consultation to discuss your case, and let us show you how we can help make things right.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/golf-cart-accidents/golf-cart-accident-claims-tampa-florida-carter-law.webp",
+    metaDescription: `Carter Injury Law handles golf cart accident claims involving negligent drivers, unsafe properties, child injuries and insurance disputes in Tampa.`,
+    details: ``,
   },
 
   {
@@ -1728,213 +1545,29 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Uber/Lyft/Ridesharing Accidents",
     slug: "uber-lyft-ridesharing-accidents",
     image:
-      "/assets/servicepage/auto-accidents/uber-lyft-ridesharing-accidents.jpg",
-    metaDescription: `A ridesharing accident claim is a legal process through which victims seek compensation for injuries sustained in an accident involving an Uber, Lyft, or other rideshare service vehicle. These cases often come with unique challenges due to the layered insurance policies and legal requirements specific to ridesharing companies.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Uber/Lyft/Ridesharing Accidents
-  
-    </h1>
-
-    
-    <img
-      src="/assets/servicepage/auto-accidents/uber-lyft-ridesharing-accidents.jpg"
-      alt="Uber/Lyft/Ridesharing Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A ridesharing accident claim is a legal process through which victims seek compensation for injuries sustained in an accident involving an Uber, Lyft, or other rideshare service vehicle. These cases often come with unique challenges due to the layered insurance policies and legal requirements specific to ridesharing companies.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Anyone injured in a rideshare accident—whether as a passenger, another driver, or a pedestrian—may file a claim to seek compensation for their injuries. These claims are crucial for individuals who face mounting medical bills or loss of income due to the accident.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-           Navigating the insurance policies involved in Uber and Lyft accidents can be complex, as these companies have specific coverages that vary depending on the driver’s status (e.g., waiting for a ride, en route, or carrying passengers). Without legal guidance, victims may find it difficult to receive fair compensation, with insurance companies often trying to settle for less. The statute of limitations for filing a rideshare accident claim in Florida is four years, underscoring the importance of prompt action.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law is well-versed in the unique insurance issues surrounding rideshare accidents. We’ll analyze every detail of the accident and each applicable insurance policy to secure the best outcome for your claim.
-        </li>
-
-        <li>
-            With our extensive experience in handling rideshare accident cases, we are equipped to negotiate aggressively with insurance companies and, if necessary, represent you in court, so you’re not left shortchanged by technicalities or policy loopholes.
-        </li>
-
-        <li>
-            We operate on a no-win, no-fee basis. Contact us today for a free consultation to discuss your case and let our team guide you toward rightful compensation.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+      "/assets/areas-of-practice/uber-lyft-ridesharing-accidents/uber-lyft-rideshare-accident-claims-tampa-fl.webp",
+    metaDescription: `Carter Injury Law handles Uber and Lyft accident claims, addressing driver liability, rideshare insurance coverage and injury-related losses.`,
+    details: ``,
   },
 
   {
     icon: "/assets/servicepage/icon/car-icon.png",
     title: "Bus Accidents",
     slug: "bus-accidents",
-    image: "/assets/servicepage/auto-accidents/bus-accidents.jpg",
-    metaDescription: `A bus accident claim allows victims to seek compensation for injuries caused by city transit, charter, or school bus accidents. Due to their size and weight, bus accidents often result in serious injuries like fractures, head trauma, and vertebral damage. Florida law holds bus operators and companies responsible for maintaining safe driving practices and ensuring the safety of passengers and others on the road.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    Bus Accidents
-  
-    </h1>
-
-   
-    <img
-      src="/assets/servicepage/auto-accidents/bus-accidents.jpg"
-      alt="Bus Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        A bus accident claim allows victims to seek compensation for injuries caused by city transit, charter, or school bus accidents. Due to their size and weight, bus accidents often result in serious injuries like fractures, head trauma, and vertebral damage. Florida law holds bus operators and companies responsible for maintaining safe driving practices and ensuring the safety of passengers and others on the road.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           Individuals injured in a bus accident—whether as passengers on the bus, pedestrians, or other drivers—can benefit from filing a claim. Bus accident victims may face costly medical treatments, physical therapy, and lost income. A successful claim helps secure compensation to alleviate these burdens.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-           Bus accident claims can be complex due to the involvement of government entities (in the case of city buses) or large, often well-insured transportation companies. Without the help of an experienced attorney, victims may face difficulties in holding these entities accountable. Additionally, the statute of limitations for bus accidents in Florida is four years, so timely legal action is crucial to preserving your rights.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           We dive deep into every aspect of your case, gathering evidence from accident reports, surveillance footage, and eyewitness testimony to build a strong case on your behalf.
-        </li>
-
-        <li>
-            Whether your case involves a city transit system, a private charter bus company, or a school district, we understand how to deal with the complexities of claims against these large organizations, ensuring that you’re not taken advantage of by their legal teams.
-        </li>
-
-        <li>
-            We work on a contingency basis, meaning you don’t pay us unless we successfully recover damages for you. Reach out today for a free consultation, and let us fight for your rights.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/bus-accidents/bus-accident-claims-tampa-transit-school-bus.webp",
+    metaDescription: `Carter Injury Law handles bus accident claims involving public transit, school buses, charter services, government liability and serious injuries in Tampa.`,
+    details: ``,
   },
 
   {
     icon: "/assets/servicepage/icon/car-icon.png",
     title: "RV Accidents",
     slug: "rv-accidents",
-    image: "/assets/servicepage/auto-accidents/rv-accidents.jpg",
-    metaDescription: `An RV accident claim involves seeking compensation for injuries caused in accidents involving recreational vehicles (RVs), which can range from motorhomes to campers. Given the size and weight of RVs, accidents can result in severe injuries, including fractures, head trauma, and internal injuries. RV accidents often happen on highways, in campgrounds, or when maneuvering through tight spaces.`,
-    details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
-    <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
-
-    RV Accidents
-  
-    </h1>
-
-    
-    <img
-      src="/assets/servicepage/auto-accidents/rv-accidents.jpg"
-      alt="RV Accidents"
-      className="w-full py-3"
-    />
-
-
-
-    <p className="text-base md:text-lg">
-        An RV accident claim involves seeking compensation for injuries caused in accidents involving recreational vehicles (RVs), which can range from motorhomes to campers. Given the size and weight of RVs, accidents can result in severe injuries, including fractures, head trauma, and internal injuries. RV accidents often happen on highways, in campgrounds, or when maneuvering through tight spaces.
-    </p>
-
-    <p class="text-base md:text-lg font-bold mb-1 pl-0">
-        Who Should File a Claim and Why Having an Attorney Is Essential
-    </p>
-
-  <ul class="list-disc text-base md:text-lg pl-0">
-      <li>
-          <span class="font-bold">
-              Benefits of Filing: 
-          </span>
-           RV accident claims are appropriate for anyone injured in an RV accident, whether as a driver, passenger, or pedestrian. If you’ve been involved in an RV crash that resulted in significant injury or property damage, pursuing a claim can help secure compensation to cover medical bills, vehicle repairs, and lost income.
-      </li>
-
-      <li>
-          <span class="font-bold">
-              Consequences Without Representation: 
-          </span> 
-           RV accidents often involve more complex legal situations, especially if the accident involves a motorhome rental company, commercial RV, or if the crash involves issues like road conditions or vehicle defects. Handling these claims without legal representation can lead to an unfair settlement, especially when dealing with large insurance companies. The statute of limitations for RV accident claims in Florida is four years, so it's crucial to act quickly and protect your rights.
-      </li>
-    </ul>
-  </p>
-
-
-   <p class="text-base md:text-lg font-bold mb-1 pl-0">
-      Carter Injury Law: Committed to Securing the Justice You Deserve
-    </p>
-
-    
-      <ul class="list-disc text-base md:text-lg pl-0">
-        <li>
-           Carter Injury Law will thoroughly investigate your RV accident, reviewing all relevant details such as driver behavior, vehicle maintenance records, and road conditions to build a strong case. Our team will also gather witness statements and accident reports to ensure no details are overlooked.
-        </li>
-
-        <li>
-            Whether you were in a private RV, a rental, or involved in a commercial RV accident, we have the expertise to handle complex cases. We know how to navigate claims involving multiple parties, such as RV owners, rental agencies, and insurance companies, to ensure you get the compensation you deserve.
-        </li>
-
-        <li>
-            We only get paid if you win your case. Contact us today for a free consultation to discuss how we can help you recover from your RV accidents.
-        </li>
-      </ul>
-    </p>
-</div>
-`,
+    image:
+      "/assets/areas-of-practice/rv-accidents/rv-accident-claims-tampa-florida-motorhome-crash.webp",
+    metaDescription: `Explore RV accident claims in Tampa with Carter Injury Law. Learn how an attorney can pursue compensation for medical bills and other accident-related losses.`,
+    details: ``,
   },
 
   {
