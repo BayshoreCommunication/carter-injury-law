@@ -21,12 +21,9 @@ export default function ChecklistCoverageSection() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           {checklistPhases.map((phase) => (
-            <div
-              key={phase.id}
-              className="flex flex-col gap-4 border-t-[5px] border-secondary pt-5"
-            >
+            <div key={phase.id} className="flex flex-col gap-4">
               <div className="flex items-center justify-between gap-2">
                 <h3 className="text-xl font-bold text-secondary">
                   {phase.title}

@@ -15,13 +15,13 @@ export default function FloridaRulesSection() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
           {floridaRules.map((rule, index) => {
             const Icon = ruleIcons[index % ruleIcons.length];
             return (
               <div
                 key={rule.title}
-                className="flex flex-col gap-3 rounded-xl border border-gray-200 border-t-4 border-t-secondary bg-gray-50/70 p-6 shadow-sm transition-shadow duration-200 hover:shadow-md"
+                className="flex flex-col gap-3 rounded-xl border border-gray-200 bg-gray-50/70 p-6 shadow-sm transition-shadow duration-200 hover:shadow-md"
               >
                 <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-secondary text-white">
                   <Icon className="h-5 w-5" />
