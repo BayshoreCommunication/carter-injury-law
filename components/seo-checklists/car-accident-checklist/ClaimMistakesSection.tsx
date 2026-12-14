@@ -5,7 +5,7 @@ import { claimMistakes } from "./carAccidentChecklistData";
 export default function ClaimMistakesSection() {
   return (
     <section className="w-full bg-[#F4F6F9] py-16 md:py-20">
-      <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto">
         <div className="mb-10 md:mb-12 flex flex-col gap-3">
           <div className="h-1 w-14 rounded-full bg-primary" />
           <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-secondary tracking-tight">

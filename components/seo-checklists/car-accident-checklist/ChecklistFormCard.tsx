@@ -31,7 +31,7 @@ const INITIAL_VALUES: FormValues = {
 function validateForm(values: FormValues): FormErrors {
   const errors: FormErrors = {};
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
-  const phoneRegex = /^[+]?[(]?[0-9]{1,4}[)]?[-\s./0-9]*$/;
+  const phoneCharsRegex = /^[0-9+\-().\s]+$/;
 
   if (!values.name.trim()) {
     errors.name = "Name is required.";
@@ -43,8 +43,12 @@ function validateForm(values: FormValues): FormErrors {
     errors.email = "Please enter a valid email address.";
   }
 
-  if (values.phone.trim() && !phoneRegex.test(values.phone.trim())) {
-    errors.phone = "Please enter a valid phone number.";
+  const trimmedPhone = values.phone.trim();
+  if (trimmedPhone) {
+    const digitCount = trimmedPhone.replace(/\D/g, "").length;
+    if (!phoneCharsRegex.test(trimmedPhone) || digitCount < 7 || digitCount > 15) {
+      errors.phone = "Please enter a valid phone number.";
+    }
   }
 
   return errors;
@@ -132,6 +136,9 @@ export default function ChecklistFormCard() {
               name="name"
               type="text"
               autoComplete="name"
+              aria-required="true"
+              aria-invalid={Boolean(formErrors.name)}
+              aria-describedby={formErrors.name ? "checklist-name-error" : undefined}
               value={formValues.name}
               onChange={(e) => handleChange("name", e.target.value)}
               placeholder="Your full name"
@@ -143,7 +150,11 @@ export default function ChecklistFormCard() {
             />
           </div>
           {formErrors.name && (
-            <p className="mt-1 text-xs font-medium text-primary">
+            <p
+              id="checklist-name-error"
+              role="alert"
+              className="mt-1 text-xs font-medium text-primary"
+            >
               {formErrors.name}
             </p>
           )}
@@ -163,6 +174,9 @@ export default function ChecklistFormCard() {
               name="email"
               type="email"
               autoComplete="email"
+              aria-required="true"
+              aria-invalid={Boolean(formErrors.email)}
+              aria-describedby={formErrors.email ? "checklist-email-error" : undefined}
               value={formValues.email}
               onChange={(e) => handleChange("email", e.target.value)}
               placeholder="you@example.com"
@@ -174,7 +188,11 @@ export default function ChecklistFormCard() {
             />
           </div>
           {formErrors.email && (
-            <p className="mt-1 text-xs font-medium text-primary">
+            <p
+              id="checklist-email-error"
+              role="alert"
+              className="mt-1 text-xs font-medium text-primary"
+            >
               {formErrors.email}
             </p>
           )}
@@ -194,6 +212,8 @@ export default function ChecklistFormCard() {
               name="phone"
               type="tel"
               autoComplete="tel"
+              aria-invalid={Boolean(formErrors.phone)}
+              aria-describedby={formErrors.phone ? "checklist-phone-error" : undefined}
               value={formValues.phone}
               onChange={(e) => handleChange("phone", e.target.value)}
               placeholder="(813) 555-0199"
@@ -205,7 +225,11 @@ export default function ChecklistFormCard() {
             />
           </div>
           {formErrors.phone && (
-            <p className="mt-1 text-xs font-medium text-primary">
+            <p
+              id="checklist-phone-error"
+              role="alert"
+              className="mt-1 text-xs font-medium text-primary"
+            >
               {formErrors.phone}
             </p>
           )}

@@ -17,7 +17,7 @@ export default function ChecklistHeroBanner() {
         className="h-1 w-full bg-gradient-to-r from-primary via-[#EC1D21] to-primary"
       />
 
-      <div className="relative z-10 mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8 py-14 md:py-20 lg:py-24">
+      <div className="relative z-10 container mx-auto py-14 md:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left column: Headline, copy, firm credibility & 24/7 phone CTA */}
           <div className="lg:col-span-7 flex flex-col gap-6">

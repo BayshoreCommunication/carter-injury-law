@@ -7,7 +7,7 @@ export default function ChecklistCtaSection() {
   return (
     <>
       <section className="w-full bg-[#F4F6F9] py-14 md:py-16 border-t border-gray-200/80">
-        <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8">
+        <div className="container mx-auto">
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 lg:gap-10 rounded-2xl bg-secondary p-8 md:p-10 text-white shadow-xl border-l-4 border-l-primary">
             <div className="max-w-2xl space-y-2.5">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
@@ -30,7 +30,7 @@ export default function ChecklistCtaSection() {
       </section>
 
       <section className="w-full bg-white py-10 border-t border-gray-100">
-        <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8 text-sm leading-relaxed text-gray-500 space-y-1.5">
+        <div className="container mx-auto text-sm leading-relaxed text-gray-500 space-y-1.5">
           <p className="font-semibold text-secondary">
             {bottomCtaContent.officeLine}
           </p>
