@@ -17,12 +17,11 @@ export const metadata: Metadata = {
   title: pageMetadata.title,
   description: pageMetadata.description,
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
     googleBot: {
-      index: true,
-      follow: true,
-      noimageindex: false,
+      index: false,
+      follow: false,
     },
   },
   alternates: {

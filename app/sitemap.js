@@ -38,7 +38,6 @@ export default async function sitemap() {
     "/airline-and-aviation-injuries-in-tampa",
     "/appointment",
     "/blog",
-    "/car-accident-checklist",
     "/career",
     "/contact",
     "/cookie-policy",
