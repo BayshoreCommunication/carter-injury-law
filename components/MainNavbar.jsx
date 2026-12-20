@@ -310,7 +310,7 @@ const MainNavbar = () => {
             <Link href="/" aria-label="Carter Injury Law Home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/assets/site-logo/logo.webp"
+                src="/assets/site-logo/logo-mobile.webp"
                 alt="Carter Injury Law Logo"
                 width={260}
                 height={31}

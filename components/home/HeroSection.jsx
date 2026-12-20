@@ -5,8 +5,23 @@ import SectionLayout from "../shared/SectionLayout";
 const HeroSection = () => {
   return (
     <div>
-      <div className="w-full bg-heroBg bg-cover bg-center">
-        <div className="container pt-4 md:pb-0 md:pt-6 lg:pt-10">
+      <div className="relative w-full">
+        <div
+          className="absolute inset-0 overflow-hidden pointer-events-none"
+          aria-hidden="true"
+        >
+          <Image
+            src="/assets/homepage/header-bg.webp"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            quality={75}
+            className="object-cover object-center"
+          />
+        </div>
+
+        <div className="relative z-10 container pt-4 md:pb-0 md:pt-6 lg:pt-10">
           <div className="grid grid-cols-1 md:grid-cols-2 items-end justify-between gap-x-20">
             <div className="flex items-end justify-center">
               <Image
@@ -16,6 +31,7 @@ const HeroSection = () => {
                 height={508}
                 priority
                 fetchPriority="high"
+                quality={75}
                 sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 600px"
                 className="w-full max-w-[600px] h-auto"
               />
