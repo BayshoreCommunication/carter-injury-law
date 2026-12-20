@@ -7,10 +7,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import PracticeAreasSection from "@/components/shared/PracticeAreasSection";
 
 export const metadata = {
-  title:
-    "Trusted Personal Injury Attorneys | Experts in Auto Accidents, Medical Malpractice & More",
+  title: "Our Mission Is Justice and Compassion for Tampa Clients",
   description:
-    "Learn more about our dedicated team of personal injury attorneys. Specializing in Auto Accidents, Premises Liability, Wrongful Death, Medical Malpractice, and more, we’re here to fight for your rights in Tampa, Florida.",
+    "Our mission at Carter Injury Law: deliver justice with compassion and clear communication, treating every client like family. Learn what drives our Tampa team.",
   alternates: {
     canonical: "/mission-statement",
   },

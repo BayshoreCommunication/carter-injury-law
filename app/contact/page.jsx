@@ -5,10 +5,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import TestimonialSlideSection from "@/components/shared/TestimonialSlideSection";
 
 export const metadata = {
-  title:
-    "Top Tampa Personal Injury Lawyer in florida | Carter Injury Law | Florida Dog bite lawyer ",
+  title: "Contact a Tampa Injury Lawyer 24/7 for a Free Evaluation",
   description:
-    "Reach out to Carter Injury Law, your trusted personal injury attorneys in Tampa, Florida. Contact us for expert legal advice on auto accidents, slip and falls, medical malpractice, and more. We're here to help with your injury claim!",
+    "Hurt in an accident? Contact Carter Injury Law 24/7 for a free, confidential case evaluation. Call (813) 922-0228 or message us. No fee unless we win.",
   alternates: {
     canonical: "/contact",
   },

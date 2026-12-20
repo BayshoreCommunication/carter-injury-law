@@ -5,9 +5,9 @@ import TestimonialsSection from "@/components/testimonials/TestimonialsSection";
 import React from "react";
 
 export const metadata = {
-  title: "Client Testimonials | Carter Injury Law - Personal Injury Attorneys",
+  title: "Read 5-Star Reviews From Real Tampa Injury Clients Today",
   description:
-    "Read client testimonials to see why Carter Injury Law is a top choice for personal injury representation in Tampa, Florida. Hear from clients who received successful outcomes in auto accidents, slip and falls, and other injury cases.",
+    "Read 5-star reviews from Tampa clients who trusted Carter Injury Law after car crashes and injuries. Hear their stories and see how we can help you too.",
 
   alternates: {
     canonical: "/testimonials",

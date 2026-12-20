@@ -4,9 +4,9 @@ import FAQ from "@/components/shared/FAQ";
 import React from "react";
 
 export const metadata = {
-  title: "Frequently Asked Questions | Carter Injury Law - Tampa Attorneys",
+  title: "Get Answers to Your Tampa Personal Injury Questions Here",
   description:
-    "Get answers to your questions about personal injury claims, auto accidents, medical malpractice, and more at Carter Injury Law. Our FAQs provide valuable insights to help you understand your legal rights and the claims process.",
+    "Get answers to common questions about injury claims in Florida: costs, timelines, settlements and what to do next. Questions? Call Carter Injury Law for help.",
   alternates: {
     canonical: "/faq",
   },

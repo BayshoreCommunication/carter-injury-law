@@ -8,10 +8,9 @@ import TestimonialSlideSection from "@/components/shared/TestimonialSlideSection
 import TestimonialCardsSection from "@/components/home/TestimonialCardsSection";
 
 export const metadata = {
-  title:
-    "Experienced Personal Injury Attorney in Tampa, Florida | Carter Injury Law",
+  title: "Hurt in an Accident in Tampa? Get a Free Case Review Today",
   description:
-    "Need expert legal help after an accident? Our experienced personal injury attorney in Tampa, Florida, is here to fight for your rights and secure the compensation you deserve. Call today for a free consultation!",
+    "Hurt because of someone's negligence? Carter Injury Law fights for the payout you deserve. No fees unless we win. Call (813) 922-0228 for a free case review.",
   alternates: {
     canonical: "/",
   },

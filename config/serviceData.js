@@ -1531,7 +1531,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Slip and Fall Accidents",
     slug: "slip-and-falls",
     image: "/assets/servicepage/premises-liability/slip-and-falls.jpg",
-    metaDescription: `Slip and fall accidents are a common type of premises liability claim. These occur when someone slips, trips, or falls due to hazardous conditions on someone else's property, such as wet floors, uneven surfaces, or poorly lit areas. Florida law holds property owners responsible for maintaining safe environments, which means they’re accountable if negligence leads to injury.`,
+    metaTitle: "Hurt in a Slip and Fall in Tampa? Talk to a Lawyer for Free",
+    metaDescription: "Slipped on a wet floor or unsafe property? Our Tampa slip and fall attorneys prove negligence and fight for full pay. No win, no fee. Free case review today.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1609,7 +1610,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Trip and Fall Accidents",
     slug: "trip-and-falls",
     image: "/assets/servicepage/premises-liability/trip-and-falls.jpg",
-    metaDescription: `Trip and fall accidents happen when a person trips over an obstacle or uneven surface, leading to injuries. Common causes include poorly maintained sidewalks, loose carpeting, or unexpected hazards on walkways. In Florida, property owners are legally required to maintain safe environments, meaning they may be liable if their negligence causes an accident.`,
+    metaTitle: "Tripped and Hurt in Tampa? Get a Free Trip and Fall Review",
+    metaDescription: "Tripped on a broken stair or uneven walkway? Carter Injury Law holds negligent property owners accountable. Free consultation, no fee unless we win. Call now.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1687,7 +1689,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Dog Bite Injuries",
     slug: "dog-bites",
     image: "/assets/servicepage/premises-liability/dog-bites.jpg",
-    metaDescription: `Dog bite injuries can have severe physical and emotional consequences, often requiring immediate medical treatment and long-term care. In Florida, dog owners are legally liable for damages if their dog bites another person, regardless of the dog’s history or the owner’s knowledge of prior aggression. This legal standard is intended to ensure victims can seek compensation for medical bills, emotional distress, and other costs.`,
+    metaTitle: "Bitten by a Dog in Tampa? Make the Owner Pay, Call Us Free",
+    metaDescription: "Bitten by a dog in Florida? Carter Injury Law pursues owners and insurers for medical bills, scarring and trauma. Free consultation, no fee unless you win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1765,7 +1768,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Negligent Security",
     slug: "negligent-security",
     image: "/assets/servicepage/premises-liability/negligent-security.jpg",
-    metaDescription: `Negligent security cases arise when property owners fail to implement reasonable safety measures, leading to preventable crimes such as assault, robbery, or theft. Under Florida law, property owners have a duty to ensure their premises are safe for visitors and tenants, especially in areas with a history of criminal activity. When this responsibility is ignored, victims may have grounds for a negligent security claim.`,
+    metaTitle: "Attacked Due to Poor Security? Get Free Tampa Legal Help",
+    metaDescription: "Attacked because of poor lighting, broken locks or no guards? Our Tampa negligent security lawyers hold owners liable. Free, confidential case evaluation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1844,7 +1848,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Burn Injuries",
     slug: "burn-injuries",
     image: "/assets/servicepage/premises-liability/burn-injuries.jpg",
-    metaDescription: `Burn injuries can result from various accidents, including fires, chemical exposure, defective products, and unsafe premises. These injuries often require extensive medical care and rehabilitation, with victims facing lasting physical and emotional scars. Florida law provides pathways for burn injury victims to seek compensation if the injury resulted from someone else’s negligence, such as in cases involving unsafe conditions or product defects.`,
+    metaTitle: "Burned Because of Negligence? Talk to a Tampa Burn Lawyer",
+    metaDescription: "Suffered a serious burn due to someone's negligence? Our Tampa burn injury lawyers pursue medical bills, scarring and pain damages. Call for a free review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1924,7 +1929,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Boat Accident",
     slug: "boating-accidents",
     image: "/assets/servicepage/general-negligence/boating-accidents.jpg",
-    metaDescription: `A boat accident refers to any incident that happens while operating a boat or watercraft, leading to injury, property damage, or even loss of life. These accidents often occur due to collisions, hitting submerged objects, capsizing, equipment failure, or operator negligence. In Florida, with its vast waterways, there are strict boating safety laws in place. When boat operators fail to follow these regulations, they can be held accountable for the resulting harm.`,
+    metaTitle: "Hurt in a Boating Accident? Get a Free Tampa Lawyer Review",
+    metaDescription: "Hurt in a boating crash on Tampa Bay or Florida waters? Our attorneys go after reckless operators and owners for your damages. No fee unless we win. Call us.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -1998,7 +2004,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Jet Ski Accident",
     slug: "jet-ski-accidents",
     image: "/assets/servicepage/general-negligence/jet-ski-accidents.jpg",
-    metaDescription: `A jet ski accident involves injuries or damages caused while operating or riding on a jet ski, also known as a personal watercraft (PWC). These accidents can occur due to collisions with other watercraft, obstacles, or even poor weather conditions, as well as operator errors such as reckless driving or not following safety regulations. Florida, with its large coastline and boating culture, experiences many jet ski accidents annually. Injuries can range from minor to severe, including head trauma, broken bones, spinal injuries, or drowning.`,
+    metaTitle: "Jet Ski Accident? Tampa Lawyers Fight for Your Recovery",
+    metaDescription: "Injured on a jet ski or personal watercraft? Our Tampa lawyers fight reckless riders, rental companies and insurers for your recovery. Free case evaluation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2073,7 +2080,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     slug: "airline-and-aviation-injuries",
     image:
       "/assets/servicepage/general-negligence/airline-and-aviation-injuries.jpg",
-    metaDescription: `Airline and aviation injuries occur during air travel, including accidents on commercial or private aircraft or while boarding or disembarking. These can result from crashes, turbulence, slip and falls, safety failures, or faulty equipment. Aviation accidents may involve passengers and crew, such as pilots or flight attendants. In Florida, the FAA regulates airline safety, and these claims are complicated, often involving airlines, manufacturers, and maintenance crews.`,
+    metaTitle: "Hurt on a Flight? Get a Free Airline Injury Review in FL",
+    metaDescription: "Injured on a flight, in turbulence or an aviation crash? Our Florida lawyers take on airlines and manufacturers for your recovery. Free, confidential review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2149,7 +2157,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Car Accident Wrongful Death",
     slug: "car-accident-wrongful-death",
     image: "/assets/servicepage/wrongful-death/car-accident-wrongful-death.jpg",
-    metaDescription: `A car accident wrongful death claim arises when someone dies due to another driver's negligence, recklessness, or intentional actions. Florida law allows surviving family members—such as a spouse, children, or parents—to seek compensation for funeral costs, lost income, and emotional distress. The goal is to hold the responsible party accountable and provide financial support to those left behind after a tragic loss.`,
+    metaTitle: "Lost a Loved One in a Car Crash? Tampa Wrongful Death Help",
+    metaDescription: "Lost a loved one in a Tampa car crash? Our wrongful death lawyers pursue justice and financial relief for your family. Compassionate help. Free case review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2224,7 +2233,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     slug: "premises-liability-wrongful-death",
     image:
       "/assets/servicepage/wrongful-death/premises-liability-wrongful-death.jpg",
-    metaDescription: `A premises liability wrongful death claim arises when a fatality occurs due to unsafe conditions on someone else’s property. In Florida, property owners are required to maintain safe premises. When negligence—such as hazardous conditions like slippery floors, broken stairs, or poor security—leads to death, the property owner may be liable.`,
+    metaTitle: "Lost Someone to Unsafe Property? Get Free Tampa Legal Help",
+    metaDescription: "A loved one died from unsafe property conditions? Our Tampa lawyers hold negligent owners accountable and fight for your family. Free, caring consultation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2295,7 +2305,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Nursing Home Wrongful Death",
     slug: "nursing-home-wrongful-death",
     image: "/assets/servicepage/wrongful-death/nursing-home-wrongful-death.jpg",
-    metaDescription: `A nursing home wrongful death claim occurs when a resident dies due to neglect, abuse, or poor care. Florida law requires that facilities uphold high standards of care. When a nursing home fails in its duties—through inadequate staffing, neglect, or abuse—the result can be fatal. In such cases, the facility can be held liable, allowing families to seek justice and accountability.`,
+    metaTitle: "Nursing Home Death? Talk to a Tampa Wrongful Death Lawyer",
+    metaDescription: "Lost a parent to nursing home neglect or abuse? Our Tampa wrongful death lawyers demand answers and justice for your family. Call for a free consultation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2370,7 +2381,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     slug: "medical-malpractice-wrongful-death",
     image:
       "/assets/servicepage/wrongful-death/medical-malpractice-wrongful-death.jpg",
-    metaDescription: `A medical malpractice wrongful death claim happens when a patient’s life is lost due to negligence or the failure of healthcare professionals to provide a standard level of care. This could involve misdiagnosis, surgical errors, medication mistakes, or failure to treat a critical condition, among other forms of negligence. In Florida, medical professionals are held to strict standards, and when their actions—or lack of actions—lead to a patient's death, surviving family members can pursue justice through a wrongful death claim.`,
+    metaTitle: "Medical Error Cost a Life? Talk to a Tampa Lawyer for Free",
+    metaDescription: "Did a medical error take your loved one's life? Our Tampa attorneys investigate and fight for justice and compensation. Free, compassionate case evaluation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2442,7 +2454,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     slug: "product-liability-wrongful-death",
     image:
       "/assets/servicepage/wrongful-death/product-liability-wrongful-death.jpg",
-    metaDescription: `A product liability wrongful death claim arises when a person dies due to a defective or unsafe product. Florida law holds manufacturers, distributors, and sellers responsible for ensuring their products are safe. If defects—such as design flaws, manufacturing errors, or inadequate warnings—lead to a fatal accident, the responsible parties can be held liable.`,
+    metaTitle: "Defective Product Death? Get a Free Wrongful Death Review",
+    metaDescription: "Lost someone to a defective or dangerous product? Our Florida wrongful death lawyers hold manufacturers responsible. Call Carter Injury Law for a free review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2519,7 +2532,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Medication Errors",
     slug: "medication-errors",
     image: "/assets/servicepage/medical-malpractice/surgical-errors.jpg",
-    metaDescription: `Medication errors happen when a healthcare provider prescribes or administers the wrong medication, dosage, or fails to account for potential drug interactions. This can result in harm to the patient. These errors can occur in hospitals, nursing homes, pharmacies, and clinics. In Florida, under §95.11(5) you have 2 years from the date the error was discovered or should have been discovered with due diligence. This period can extend up to 4 years from the date of the incident, but not later than.`,
+    metaTitle: "Harmed by a Medication Error? Get a Free Tampa Case Review",
+    metaDescription: "Harmed by the wrong drug, wrong dose or a bad interaction? Our Tampa medication error lawyers fight for your recovery. Free case review, no fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2590,7 +2604,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Surgical Errors",
     slug: "surgical-errors",
     image: "/assets/servicepage/medical-malpractice/surgical-errors.jpg",
-    metaDescription: `Surgical errors occur when a mistake during surgery causes harm to a patient. These errors can include operating on the wrong body part, leaving surgical instruments inside the patient, or performing an unnecessary procedure. Florida Statute of Limitations § 95.11(5)(c) governs the timeframe for filing medical malpractice claims, including those arising from surgical errors. Generally, a plaintiff must file a lawsuit within 2 years of the date of the incident. Conversely, within 2 years of the date the injury was discovered or should have been discovered through reasonable diligence.`,
+    metaTitle: "Hurt by a Surgical Error? Get a Free Tampa Case Evaluation",
+    metaDescription: "Wrong-site surgery, retained tools or surgical mistakes? Our Tampa attorneys fight for victims of operating room errors. Free consultation, no upfront cost.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2661,7 +2676,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Birth Injuries",
     slug: "birth-injuries",
     image: "/assets/servicepage/medical-malpractice/birth-injuries.jpg",
-    metaDescription: `When a newborn suffers harm due to errors or negligence during labor and delivery known as birth injury. These injuries can range from minor trauma to serious, life-altering conditions like cerebral palsy, Erb’s palsy, brachial plexus injury (BPI), brain damage, or intrauterine fetal demise. In Florida under statute §95.11, you generally have 2 years to file a lawsuit for a birth injury. If you didn't know about the injury until after the 2-year deadline, you might still have time to sue (known as the discovery rule). If the doctor or hospital left the state, the deadline might be extended. Additionally, if the injured person is a minor, disabled, or mentally ill, special rules might apply.`,
+    metaTitle: "Birth Injury Changed Your Life? Tampa Lawyers Fight for You",
+    metaDescription: "Did a birth injury change your child's life? Our Tampa birth injury lawyers fight for the care and resources your family needs. Free, caring consultation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2732,7 +2748,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Delayed Diagnosis",
     slug: "delayed-diagnosis",
     image: "/assets/servicepage/medical-malpractice/delayed-diagnosis.jpg",
-    metaDescription: `In Florida, medical malpractice for a delayed diagnosis is covered under Florida Statute 766.102. A delayed diagnosis occurs when a medical professional fails to identify a condition or illness within a reasonable time frame, leading to a delay in necessary treatment. This can result in worsened health outcomes, as early treatment opportunities are missed. If a delayed diagnosis causes further harm, you may be able to sue the healthcare provider for medical malpractice.`,
+    metaTitle: "Diagnosis Came Too Late? Get a Free Tampa Case Evaluation",
+    metaDescription: "Did a late diagnosis let your illness get worse? Our Tampa lawyers fight for patients harmed by medical delays. Call for a free, confidential case evaluation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2803,7 +2820,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Anesthesia Errors",
     slug: "anesthesia-errors",
     image: "/assets/servicepage/medical-malpractice/anesthesia-errors.jpg",
-    metaDescription: `Anesthesia errors in Florida are covered under §458 of the Florida Statutes. A supervising anesthesiologist is liable for the actions of their anesthesiologist assistant. The Board of Medicine can impose penalties on anesthesiologist assistants who violate the statute §456. Anesthesia errors can cause serious complications, such as brain damage, organ failure, or death. If an anesthesia error was caused by negligence, you may be able to pursue a medical malpractice lawsuit. The statute of limitations for medical malpractice lawsuits in Florida is 2 years from the date of the malpractice.`,
+    metaTitle: "Hurt by an Anesthesia Error? Get a Free Tampa Case Review",
+    metaDescription: "Hurt by an anesthesia overdose or monitoring mistake? Our Tampa lawyers fight for victims of anesthesia errors. Free consultation. No fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2874,7 +2892,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Failure to Treat",
     slug: "failure-to-treat",
     image: "/assets/servicepage/medical-malpractice/failure-to-treat.jpg",
-    metaDescription: `"Failure to treat" occurs when a healthcare provider neglects to give necessary medical treatment after diagnosing a condition. Conversely when they fail to identify a condition that requires urgent care. This type of medical malpractice can lead to worsened health outcomes, prolonged suffering, and even preventable death. Under §766, Florida law allows patients to pursue legal action against healthcare providers for damages resulting from medical malpractice.`,
+    metaTitle: "Doctor Failed to Treat You? Get a Free Tampa Case Review",
+    metaDescription: "Did a doctor ignore your symptoms or skip needed care? Our Tampa attorneys fight for patients harmed by failure to treat. Free review, no fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -2945,7 +2964,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Failure to Diagnose",
     slug: "failure-to-diagnose",
     image: "/assets/servicepage/medical-malpractice/failure-to-diagnose.jpg",
-    metaDescription: `According to Florida law, failure to diagnose refers to a doctor's failure to recognize a medical issue. Even when another equally competent doctor under identical circumstances might have identified the illness. And this form of medical negligence has increased in recent years. To investigate a misdiagnosis in Florida, you have to request medical records under Florida law 766.204. Additionally, you need to provide a pre-lawsuit notice to the medical provider under Florida law 766.106. The medical provider will have 90 days to respond to the notice.`,
+    metaTitle: "Doctor Missed Your Diagnosis? Get a Free Tampa Case Review",
+    metaDescription: "Did a missed diagnosis cost you critical treatment time? Our Tampa attorneys fight for patients harmed by doctor mistakes. Free, confidential case evaluation.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -3016,7 +3036,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Misdiagnosis",
     slug: "misdiagnosis",
     image: "/assets/servicepage/medical-malpractice/misdiagnosis.jpg",
-    metaDescription: `A misdiagnosis is an incorrect or missing diagnosis. It can be due to failure to diagnose, inaccurate diagnosis, or delayed diagnosis. Medical misdiagnosis can be disastrous, resulting in a lack of critical care for your illness. Even getting inappropriate therapy for a condition you do not have, leads to disease progression, ongoing suffering, and even death. It is also covered under the §766 statute of limitation.`,
+    metaTitle: "Misdiagnosed in Tampa? Get a Free Malpractice Case Review",
+    metaDescription: "Treated for the wrong condition because of a misdiagnosis? Our Tampa medical malpractice lawyers fight for your recovery. Free review. No fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 
@@ -3093,7 +3114,8 @@ With Carter Injury Law, you don’t pay unless we win. We take on your case at n
     title: "Physical Abuse",
     slug: "physical-abuse",
     image: "/assets/servicepage/nursing-home-abuse/physical-abuse.jpg",
-    metaDescription: `At nursing homes, physical abuse occurs when residents are harmed by deliberate force or rough handling, such as hitting, slapping, or improper restraint. Florida law enforces that nursing homes provide care safely and respectfully. Violating these duties, resulting in physical harm is grounds for legal action.`,
+    metaTitle: "Nursing Home Abuse Suspected? Get a Free Tampa Case Review",
+    metaDescription: "Unexplained bruises or injuries on a loved one in care? Our Tampa lawyers fight for nursing home abuse victims and their families. Free, confidential review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
 <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
   Physical Abuse
@@ -3157,7 +3179,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Neglect and Abandonment",
     slug: "neglect-and-abandonment",
     image: "/assets/servicepage/nursing-home-abuse/neglect-and-abandonment.jpg",
-    metaDescription: `In nursing homes, neglect and abandonment mean that residents don’t receive the necessary care or supervision they need. Neglect includes failure to provide food, water, medication, hygiene, or mobility assistance, while abandonment involves leaving a resident unattended for extended periods, creating dangerous situations - even life risk. Florida law mandates that nursing homes provide adequate care.`,
+    metaTitle: "Nursing Home Neglect? Talk to a Tampa Abuse Lawyer for Free",
+    metaDescription: "Bedsores, weight loss or being left alone in care? Our Tampa attorneys fight nursing home neglect and abandonment. Free consultation, no fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
 <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 Neglect and Abandonment
@@ -3219,7 +3242,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Sexual Abuse",
     slug: "sexual-abuse",
     image: "/assets/servicepage/nursing-home-abuse/sexual-abuse.jpg",
-    metaDescription: `Sexual abuse in nursing homes involves unwanted sexual contact or advances by staff, residents, or visitors. This abuse, whether physical, verbal, or emotional, often goes unreported due to victims' vulnerability. Florida law requires nursing homes to protect residents from all forms of abuse and maintain proper safety measures. When sexual abuse occurs, those responsible—individuals or the facility—can be held legally accountable.`,
+    metaTitle: "Suspect Nursing Home Sexual Abuse? Get Private Tampa Help",
+    metaDescription: "Suspect sexual abuse of a loved one in a care facility? Our Tampa lawyers offer confidential, compassionate help and fight for justice. Call for a free review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
 <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 Sexual Abuse
@@ -3281,7 +3305,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Financial Abuse",
     slug: "financial-abuse",
     image: "/assets/servicepage/nursing-home-abuse/financial-abuse.jpg",
-    metaDescription: `Nursing home financial abuse occurs when a resident’s money or assets are misused or stolen by caregivers, staff, or other residents. This can involve unauthorized access to bank accounts, credit cards, and property, or compelling residents into financial decisions. Florida law treats financial exploitation seriously, requiring nursing homes to protect residents’ finances. When they fail, families can seek legal action to recover stolen funds and hold offenders accountable.`,
+    metaTitle: "Is Someone Stealing From Your Parent? Get Free Legal Help",
+    metaDescription: "Is someone stealing from or scamming your elderly loved one? Our Tampa lawyers fight financial abuse in care settings. Call for a free, confidential review.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
 <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
 Financial Abuse
@@ -3345,14 +3370,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     slug: "temporary-partial-disability",
     image:
       "/assets/servicepage/workers-compensation/temporary-partial-disability.jpg",
-    metaDescription: `Temporary Partial Disability (TPD) claims refer to
-                    compensation for individuals who are temporarily unable to
-                    work at full capacity due to an injury or illness but are
-                    still able to perform some tasks. These claims are designed
-                    to provide financial support during recovery when a person’s
-                    ability to earn a full income is affected. This type of
-                    claim is essential for those facing a partial loss of wages
-                    due to a temporary disability.`,
+    metaTitle: "Working Fewer Hours After an Injury? Get Tampa Benefits",
+    metaDescription: "Working reduced hours after a work injury? Our Tampa workers' comp lawyers fight for the temporary partial disability benefits you are owed. Free case review.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Temporary Partial Disability Claims
@@ -3453,13 +3472,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Cut and Burn Injuries",
     slug: "cut-and-burn-injuries",
     image: "/assets/servicepage/workers-compensation/cut-and-burn-injuries.jpg",
-    metaDescription: `Cut and burn injuries refer to physical harm caused by sharp
-                    objects or exposure to heat or chemicals.These injuries can
-                    range from mild to severe and often require immediate
-                    medical attention, depending on the extent of damage to the
-                    skin and underlying tissues. If someone has suffered from
-                    these injuries, it's essential to understand their rights
-                    and seek proper legal guidance.`,
+    metaTitle: "Hurt on the Job? Get Tampa Help for Cut and Burn Injuries",
+    metaDescription: "Hurt by a deep cut or burn on the job? Our Tampa attorneys fight for workers' comp benefits for medical care, lost wages and scarring. Free case evaluation.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Cut and Burn Injuries
@@ -3558,13 +3572,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Broken Bone Injury",
     slug: "broken-bone-injury",
     image: "/assets/servicepage/workers-compensation/broken-bone-injuries.jpg",
-    metaDescription: `A broken bone injury occurs when a bone is fractured or
-                    cracked due to an impact or accident.These injuries can
-                    range from mild to severe, often requiring medical treatment
-                    and sometimes surgery. When dealing with a broken bone
-                    injury, understanding legal rights and potential claims is
-                    important, as proper legal guidance can ensure fair
-                    compensation for medical expenses and other related losses.`,
+    metaTitle: "Broken a Bone at Work? Talk to a Tampa Workers' Comp Lawyer",
+    metaDescription: "Fractured a bone at work? Our Tampa workers' compensation lawyers fight for medical care and wage benefits while you heal. Free review, no fee unless we win.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Broken Bone Injury
@@ -3657,15 +3666,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: " Catastrophic Injuries",
     slug: "catastrophic-injuries",
     image: "/assets/servicepage/workers-compensation/catastrophic-injuries.jpg",
-    metaDescription: `A catastrophic injury refers to a severe injury that results
-                    in long-term or permanent damage, such as spinal cord
-                    injuries, traumatic brain injuries, severe burns, or
-                    amputations.These injuries often require extensive medical
-                    treatment, rehabilitation, and can significantly impact the
-                    quality of life. A person injured catastrophically due to
-                    someone else’s negligence, has the right to pursue
-                    compensation for medical expenses, lost income, and pain and
-                    suffering.`,
+    metaTitle: "Life-Changing Injury? Get a Free Tampa Case Evaluation Now",
+    metaDescription: "Life-changing brain, spinal cord or workplace injury? Our Tampa lawyers fight for the benefits your long-term recovery needs. Call for a free case evaluation.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Catastrophic Injuries
@@ -3779,16 +3781,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     slug: "disability-rating-disputes",
     image:
       "/assets/servicepage/workers-compensation/disability-rating-disputes.jpg",
-    metaDescription: `A disability rating dispute arises when a veteran or
-                    individual disagrees with the disability rating assigned by
-                    the Department of Veterans Affairs (VA) after a claim is
-                    filed. The disability rating is a percentage that reflects
-                    the severity of your condition, determining the amount of
-                    compensation you receive. If a disability rating seems too
-                    low or doesn’t accurately reflect the severity of the
-                    condition, it's important to understand the process of
-                    challenging the decision to ensure the benefits are
-                    rightfully received.`,
+    metaTitle: "Low Impairment Rating? Tampa Workers' Comp Lawyer Can Help",
+    metaDescription: "Did the insurer assign a low impairment rating? Our Tampa workers' comp lawyers challenge unfair ratings and fight for the full benefits you deserve. Call now.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Disability Rating Disputes
@@ -3888,13 +3882,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     slug: "overexertion-and-overuse-injuries",
     image:
       "/assets/servicepage/workers-compensation/overexertion-and-overuse-injuries.jpg",
-    metaDescription: `Overexertion and overuse injuries occur when repetitive
-                    motions or physical strain exceed the body’s capacity, often
-                    leading to muscle, joint, or nerve damage. Such injuries can
-                    seriously impact a person's ability to work. Understanding
-                    legal options is essential, as compensation may be available
-                    to help cover medical costs and lost wages, offering vital
-                    support during recovery.`,
+    metaTitle: "Overuse Injury Claim Denied? Get Tampa Workers' Comp Help",
+    metaDescription: "Hurt from repetitive strain or heavy lifting at work? Our Tampa lawyers fight denied workers' comp claims for overuse injuries. Free, confidential case review.",
     details: ` <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Overexertion and Overuse Injuries
@@ -4004,15 +3993,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Death Claims",
     slug: "death-claims",
     image: "/assets/servicepage/workers-compensation/death-claims.jpg",
-    metaDescription: `The loss of a loved one is always a tragic experience, but
-                    when their death is caused by someone else’s negligence or
-                    wrongful actions, the grief can feel even more unbearable.
-                    In Florida, surviving family members may have the option to
-                    pursue a wrongful death claim to seek justice and
-                    compensation for their loss. A wrongful death claim is a
-                    civil lawsuit filed when a person’s death is caused by
-                    another party’s negligence, misconduct, or reckless
-                    behavior.`,
+    metaTitle: "Workplace Death Claim? Tampa Workers' Comp Lawyer Help Now",
+    metaDescription: "Lost a loved one in a workplace accident? Our Tampa lawyers help families claim workers' comp death and funeral benefits. Call for a free, caring consultation.",
     details: `      <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Death Claims
@@ -4114,17 +4096,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Manufacturing Defects",
     slug: "manufacturing-defects",
     image: "/assets/servicepage/product-liability/manufacturing-defects.jpg",
-    metaDescription: `A manufacturing fault arises when a mistake or oversight in
-                    the production process compromises the product's integrity.
-                    For example, if a machine that makes brake calipers fails,
-                    the faulty calipers might cause a vehicle accident. In
-                    Florida, you normally have 2 years to file a claim after
-                    discovering you purchased a faulty product. The statute of
-                    limitations for product liability lawsuits may begin running
-                    at the moment of the accident. In other circumstances, you
-                    may not detect an injury immediately. In many cases, the
-                    statute of limitations does not begin to run until you
-                    discover your damage.`,
+    metaTitle: "Hurt by a Poorly Made Product? Get a Free Tampa Case Review",
+    metaDescription: "Hurt by a poorly made product? Our Tampa product liability lawyers hold manufacturers accountable for defective goods. Free review, no fee unless we win.",
     details: `<div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Manufacturing Defects
@@ -4219,16 +4192,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Design Defects",
     slug: "design-defects",
     image: "/assets/servicepage/product-liability/design-defects.jpg",
-    metaDescription: `A defect in design arises when a product's design leads it
-                    to become defective. A poorly designed product may
-                    malfunction and cause harm. An example is a poorly
-                    constructed airbag that causes serious burns to passengers
-                    when it deploys. Design errors are frequently used as a
-                    basis for a product liability or faulty product lawsuit,
-                    particularly if someone suffers injury as a result of the
-                    flawed design. In Florida, a lawsuit for personal damage
-                    caused by a faulty product design must be filed within 4
-                    years.`,
+    metaTitle: "Hurt by an Unsafe Product Design? Get a Free Tampa Review",
+    metaDescription: "Injured by a product that was unsafe by design? Our Tampa lawyers fight manufacturers who put profits over your safety. Free review, no fee unless we win.",
     details: `  <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Design Defects
@@ -4321,16 +4286,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     slug: "marketing-defects-and-failure-to-warn",
     image:
       "/assets/servicepage/product-liability/marketing-defects-and-failure-to-warn.jpg",
-    metaDescription: `A marketing defect occurs when a product is dangerous but
-                            the manufacturer or distributor doesn't provide adequate or
-                            clear warnings about how to use it safely or the potential
-                            risks. For example, a medication that interacts with alcohol
-                            should have a warning label. If the defect wasn't
-                            immediately obvious, the time period might be extended.
-                            There's also a legal standard called the "discovery rule"
-                            that limits when a defect must be discovered to be
-                            actionable. The statute of limitations for a wrongful death
-                            claim is 2 years.`,
+    metaTitle: "Hurt Because of Missing Warnings? Get a Free Tampa Review",
+    metaDescription: "Hurt because a product lacked warnings or clear instructions? Our Tampa lawyers fight companies that hide risks. Free consultation, no fee unless we win.",
     details: `  <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Marketing Defects and Failure to Warn
@@ -4423,16 +4380,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     title: "Defective Medical Devices",
     slug: "defective-medical-devices",
     image: "/assets/servicepage/defective-medical-devices.jpg",
-    metaDescription: `The time frame for filing a faulty medical device lawsuit in
-                    Florida is limited by law. The statute of limitations is 4
-                    years, after which you lose your legal right to file a
-                    claim. The clock begins ticking on the day of your injury or
-                    when you should have reasonably known about the injury.
-                    Injured patients in Florida might face life-altering
-                    consequences as a result of dangerous or faulty medical
-                    devices. You might face everything from severe discomfort to
-                    catastrophic injury, lasting handicap, revision surgery, or
-                    wrongful death.`,
+    metaTitle: "Harmed by a Defective Medical Device? Get a Free Review",
+    metaDescription: "Harmed by a faulty implant, pump or surgical device? Our Tampa lawyers hold device makers accountable. Free, confidential review. No fee unless we win.",
     details: `  <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Defective Medical Devices
@@ -4528,15 +4477,8 @@ Carter Injury Law: Committed to Securing the Justice You Deserve
     slug: "defective-household-goods-and-appliances",
     image:
       "/assets/servicepage/product-liability/defective-household-goods-and-appliances.jpg",
-    metaDescription: `Household goods and appliances are meant to bring
-                    convenience and safety. But defective products can lead to
-                    serious injuries and property damage. In Florida, victims of
-                    defective product injuries have the right to seek
-                    compensation for losses through a product liability claim.
-                    This must be done within the Florida statute of limitations,
-                    which is generally 4 years from the date of the injury. It’s
-                    essential to act promptly, as missing this deadline may
-                    prevent you from recovering damages.`,
+    metaTitle: "Hurt by a Faulty Appliance? Free Tampa Product Case Review",
+    metaDescription: "Burned or hurt by a faulty appliance or household product? Our Tampa product liability lawyers fight for you. Free case review, and no fee unless we win.",
     details: `   <div className="w-full flex flex-col gap-2 lg:gap-4">
                   <h1 className="text-stone-950 font-semibold text-3xl md:text-4xl lg:text-5xl">
                     Defective Household Goods and Appliances

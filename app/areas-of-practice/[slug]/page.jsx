@@ -51,14 +51,15 @@ export async function generateMetadata({ params }) {
     notFound();
   }
   //console.log(servicesDetails);
+  const metaTitle = servicesDetails[0]?.metaTitle || servicesDetails[0]?.title;
   return {
-    title: servicesDetails[0]?.title,
+    title: metaTitle,
     description: servicesDetails[0]?.metaDescription,
     alternates: {
       canonical: `/areas-of-practice/${params.slug}`,
     },
     openGraph: {
-      title: servicesDetails[0]?.title,
+      title: metaTitle,
       description: servicesDetails[0]?.metaDescription,
       images: [
         {

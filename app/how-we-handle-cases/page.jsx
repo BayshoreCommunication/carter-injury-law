@@ -8,10 +8,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import PracticeAreasSection from "@/components/shared/PracticeAreasSection";
 
 export const metadata = {
-  title:
-    "Trusted Personal Injury Attorneys | Experts in Auto Accidents, Medical Malpractice & More",
+  title: "See How We Handle Your Tampa Injury Case From Start to End",
   description:
-    "Learn more about our dedicated team of personal injury attorneys. Specializing in Auto Accidents, Premises Liability, Wrongful Death, Medical Malpractice, and more, we’re here to fight for your rights in Tampa, Florida.",
+    "From free consultation to settlement or trial, see how Carter Injury Law handles your Tampa injury case step by step. Clear updates and no fee unless we win.",
   alternates: {
     canonical: "/how-we-handle-cases",
   },

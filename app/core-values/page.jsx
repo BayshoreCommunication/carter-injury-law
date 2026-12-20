@@ -7,10 +7,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import PracticeAreasSection from "@/components/shared/PracticeAreasSection";
 
 export const metadata = {
-  title:
-    "Trusted Personal Injury Attorneys | Experts in Auto Accidents, Medical Malpractice & More",
+  title: "Our Core Values Are Integrity and Care for Tampa Families",
   description:
-    "Learn more about our dedicated team of personal injury attorneys. Specializing in Auto Accidents, Premises Liability, Wrongful Death, Medical Malpractice, and more, we’re here to fight for your rights in Tampa, Florida.",
+    "Integrity, compassion and relentless advocacy guide every case at Carter Injury Law. See the values behind our Tampa injury team and what they mean for you.",
   alternates: {
     canonical: "/core-values",
   },

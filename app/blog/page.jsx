@@ -8,8 +8,9 @@ import CallToAction from "@/components/shared/CallToAction";
 
 // metadata
 export const metadata = {
-  title: "Blog - Carter Injury Law",
-  description: `At Carter Injury Law, you’re family. We offer open lines of communication to foster personal relationships and optimize case outcomes for our clients. `,
+  title: "Read Florida Injury Law Tips to Help Protect Your Claim",
+  description:
+    "Get practical Florida injury law advice: what to do after a crash, how claims work and how to protect your rights. Read the latest from Carter Injury Law.",
   alternates: {
     canonical: "/blog",
   },

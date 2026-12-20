@@ -3,10 +3,9 @@ import PrivacyPolicy from "@/components/privacy-policy/PrivacyPolicy";
 import CallToAction from "@/components/shared/CallToAction";
 
 export const metadata = {
-  title:
-    "Experienced Personal Injury Attorney in Tampa, Florida | Carter Injury Law",
+  title: "Read How Our Tampa Law Firm Protects Your Data and Privacy",
   description:
-    "Need expert legal help after an accident? Our  Experienced personal injury attorney in Tampa, Florida, is here to fight for your rights and secure the compensation you deserve. Call today for a free consultation!",
+    "Read how Carter Injury Law collects, uses and protects your personal information, plus our website disclaimer. Questions? Contact our Tampa office anytime.",
   alternates: {
     canonical: "/privacy-policy",
   },

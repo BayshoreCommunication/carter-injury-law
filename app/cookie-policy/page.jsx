@@ -4,10 +4,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import React from "react";
 
 export const metadata = {
-  title:
-    "Experienced Personal Injury Attorney in Tampa, Florida | Carter Injury Law",
+  title: "See How Our Tampa Law Firm Website Uses Cookies and Data",
   description:
-    "Need expert legal help after an accident? Our  Experienced personal injury attorney in Tampa, Florida, is here to fight for your rights and secure the compensation you deserve. Call today for a free consultation!",
+    "Learn how the Carter Injury Law website uses cookies to improve your experience and how to manage your preferences. Contact our Tampa team with any questions.",
   alternates: {
     canonical: "/cookie-policy",
   },

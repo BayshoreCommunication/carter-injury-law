@@ -4,9 +4,9 @@ import CallToAction from "@/components/shared/CallToAction";
 import FAQ from "@/components/shared/FAQ";
 
 export const metadata = {
-  title: "Meet Our Personal Injury Attorneys in Tampa | Carter Injury Law",
+  title: "Meet the Experienced and Caring Tampa Injury Lawyers Here",
   description:
-    "Get to know the dedicated team of personal injury attorneys at Carter Injury Law in Tampa, Florida. Our experienced lawyers handle auto accidents, slip & falls, medical malpractice, and more. Discover the professionals fighting for your rights.",
+    "Meet the Tampa attorneys and staff at Carter Injury Law. We treat clients like family and fight for every case. See who stands beside you. Call (813) 922-0228.",
   alternates: {
     canonical: "/our-team",
   },
