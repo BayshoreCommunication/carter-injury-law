@@ -109,9 +109,11 @@ const AppointmentFrom = () => {
             <div className="flex justify-center">
               <Image
                 width={550}
-                height={400}
-                src={"/assets/appointment.png"}
-                alt="appointment"
+                height={550}
+                src="/assets/appointment.webp"
+                alt="Schedule an appointment calendar illustration"
+                sizes="(max-width: 1024px) 92vw, 550px"
+                className="w-full max-w-[550px] h-auto"
               />
             </div>
           </div>
