@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/motorcycle-accident-lawyer-largo-fl",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

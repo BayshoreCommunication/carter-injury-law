@@ -7,9 +7,6 @@ export const metadata = {
   description: "",
   alternates: {
     canonical: "/career",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

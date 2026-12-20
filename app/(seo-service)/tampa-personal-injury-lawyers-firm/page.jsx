@@ -33,9 +33,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/tampa-personal-injury-lawyers-firm",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

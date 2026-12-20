@@ -32,9 +32,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/tampa-slip-and-fall-accidents-lawyer",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

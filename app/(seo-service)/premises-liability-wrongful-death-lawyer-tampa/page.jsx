@@ -32,9 +32,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/premises-liability-wrongful-death-lawyer-tampa",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

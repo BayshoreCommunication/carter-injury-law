@@ -6,9 +6,6 @@ export const metadata = {
   description: "",
   alternates: {
     canonical: "/disclaimers-and-terms-of-use",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

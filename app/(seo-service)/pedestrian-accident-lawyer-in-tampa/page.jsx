@@ -32,9 +32,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/pedestrian-accident-lawyer-in-tampa",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

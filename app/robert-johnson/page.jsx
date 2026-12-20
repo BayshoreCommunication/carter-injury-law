@@ -15,9 +15,6 @@ export const metadata = {
                     more specifically the Tampa Bay area, to be his home.`,
   alternates: {
     canonical: "/robert-johnson",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

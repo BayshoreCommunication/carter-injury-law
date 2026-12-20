@@ -14,9 +14,6 @@ export const metadata = {
     "Learn more about our dedicated team of personal injury attorneys. Specializing in Auto Accidents, Premises Liability, Wrongful Death, Medical Malpractice, and more, we’re here to fight for your rights in Tampa, Florida.",
   alternates: {
     canonical: "/how-we-handle-cases",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

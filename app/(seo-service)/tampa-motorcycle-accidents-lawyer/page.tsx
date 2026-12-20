@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/tampa-motorcycle-accidents-lawyer",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

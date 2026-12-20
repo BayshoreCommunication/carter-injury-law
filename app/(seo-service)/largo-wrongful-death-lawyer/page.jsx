@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/largo-wrongful-death-lawyer",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

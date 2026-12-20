@@ -12,9 +12,6 @@ export const metadata = {
                     wrongful death cases. Compassionate and results-driven.`,
   alternates: {
     canonical: "/david-j-carter",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

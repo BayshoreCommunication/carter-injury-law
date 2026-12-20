@@ -9,9 +9,6 @@ export const metadata = {
     "Get answers to your questions about personal injury claims, auto accidents, medical malpractice, and more at Carter Injury Law. Our FAQs provide valuable insights to help you understand your legal rights and the claims process.",
   alternates: {
     canonical: "/faq",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

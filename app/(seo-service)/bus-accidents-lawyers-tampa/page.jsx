@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/bus-accidents-lawyers-tampa",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

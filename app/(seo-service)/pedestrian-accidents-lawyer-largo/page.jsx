@@ -32,9 +32,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/pedestrian-accidents-lawyer-largo",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

@@ -8,9 +8,6 @@ export const metadata = {
   description: "",
   alternates: {
     canonical: "/appointment",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

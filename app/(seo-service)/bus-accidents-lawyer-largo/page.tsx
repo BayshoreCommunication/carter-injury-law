@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/bus-accidents-lawyer-largo",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 

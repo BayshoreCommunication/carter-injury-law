@@ -11,9 +11,6 @@ export const metadata = {
 
   alternates: {
     canonical: "/testimonials",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
   openGraph: {
     images: "/opengraph-image.jpg",

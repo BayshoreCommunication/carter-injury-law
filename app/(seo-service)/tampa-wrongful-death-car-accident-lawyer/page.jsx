@@ -31,9 +31,6 @@ export const metadata = {
   },
   alternates: {
     canonical: "/tampa-wrongful-death-car-accident-lawyer",
-    languages: {
-      "en-US": "/en-USA",
-    },
   },
 };
 
