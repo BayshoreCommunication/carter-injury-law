@@ -1,17 +1,18 @@
 const { nextui } = require("@nextui-org/react");
-const withMT = require("@material-tailwind/react/utils/withMT");
+const mtBreakpoints = require("@material-tailwind/react/theme/base/breakpoints");
 
 /** @type {import('tailwindcss').Config} */
-module.exports = withMT({
+module.exports = {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/seo-service/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
-    "./node_modules/@nextui-org/theme/dist/**/*.{js,ts,jsx,tsx}",
+    "./node_modules/@nextui-org/theme/dist/components/(accordion|breadcrumbs|button|card|divider|image|link|spinner).js",
   ],
   darkMode: "class",
   theme: {
+    screens: mtBreakpoints,
     extend: {
       colors: {
         primary: "#CE2523",
@@ -20,7 +21,7 @@ module.exports = withMT({
         white: "#FFFFFF",
       },
       backgroundImage: {
-        heroBg: `url('/assets/homepage/header-bg.png')`,
+        heroBg: `url('/assets/homepage/header-bg.webp')`,
       },
     },
     container: {
@@ -38,4 +39,4 @@ module.exports = withMT({
     },
   },
   plugins: [nextui()],
-});
+};

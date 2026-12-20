@@ -2,6 +2,7 @@ import React from "react";
 import SectionLayout from "../shared/SectionLayout";
 import Link from "next/link";
 import ScrollMotionEffect from "../motion/ScrollMotionEffect";
+import LiteYouTubeEmbed from "../shared/LiteYouTubeEmbed";
 
 const AboutSection = () => {
   return (
@@ -22,7 +23,7 @@ const AboutSection = () => {
             <div className="hidden xl:flex mt-6">
               <Link
                 href="/contact"
-                className="text-white bg-[#EC1D21]   font-semibold rounded-lg text-sm lg:text-lg  px-4 lg:px-6 xl:px-10  py-3 text-center shadow-[rgba(14,30,37,0.12)_0px_2px_4px_0px,_rgba(14,30,37,0.32)_0px_2px_16px_0px] hover:scale-105  transition duration-300"
+                className="text-white bg-[#CE2523] hover:bg-[#b51d1b] font-semibold rounded-lg text-sm lg:text-lg px-4 lg:px-6 xl:px-10 py-3 text-center shadow-[rgba(14,30,37,0.12)_0px_2px_4px_0px,_rgba(14,30,37,0.32)_0px_2px_16px_0px] hover:scale-105 transition duration-300"
               >
                 CLICK FOR FREE CASE EVALUATION
               </Link>
@@ -31,21 +32,16 @@ const AboutSection = () => {
         </ScrollMotionEffect>
         <ScrollMotionEffect effect="fade-left" duration="2000">
           <div className="mt-10 md:mt-0">
-            <div className="video-container rounded-3xl overflow-hidden">
-              <iframe
-                src={`https://www.youtube.com/embed/Zoyqx6B6v1o?si=8Dgos67WSxV-j6s-`}
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                title=" Devit Carter"
-                loading="lazy"
-                className="w-full h-64 md:h-96"
-              ></iframe>
+            <div className="relative aspect-video w-full rounded-3xl overflow-hidden bg-black">
+              <LiteYouTubeEmbed
+                videoId="Zoyqx6B6v1o"
+                title="David Carter - Carter Injury Law Introduction"
+              />
             </div>
             <div className="flex md:justify-start justify-center mt-6 xl:hidden">
               <Link
-                href="#"
-                className="text-white bg-[#EC1D21]   font-semibold rounded-lg text-sm lg:text-lg  px-4 lg:px-6 xl:px-10  py-4 text-center shadow-[rgba(14,30,37,0.12)_0px_2px_4px_0px,_rgba(14,30,37,0.32)_0px_2px_16px_0px] hover:scale-105  transition duration-300"
+                href="/contact"
+                className="text-white bg-[#CE2523] hover:bg-[#b51d1b] font-semibold rounded-lg text-sm lg:text-lg px-4 lg:px-6 xl:px-10 py-4 text-center shadow-[rgba(14,30,37,0.12)_0px_2px_4px_0px,_rgba(14,30,37,0.32)_0px_2px_16px_0px] hover:scale-105 transition duration-300"
               >
                 CLICK FOR FREE CASE EVALUATION
               </Link>

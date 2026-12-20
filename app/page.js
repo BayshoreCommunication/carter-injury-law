@@ -11,7 +11,7 @@ export const metadata = {
   title:
     "Experienced Personal Injury Attorney in Tampa, Florida | Carter Injury Law",
   description:
-    "Need expert legal help after an accident? Our  Experienced personal injury attorney in Tampa, Florida, is here to fight for your rights and secure the compensation you deserve. Call today for a free consultation!",
+    "Need expert legal help after an accident? Our experienced personal injury attorney in Tampa, Florida, is here to fight for your rights and secure the compensation you deserve. Call today for a free consultation!",
   alternates: {
     canonical: "/",
   },
@@ -23,8 +23,6 @@ export const metadata = {
 export default function Home() {
   return (
     <main className="w-full">
-      {/* <ChatBotTest /> */}
-      {/* hero section  */}
       <HeroSection />
       <AboutSection />
       <AchievementSection />

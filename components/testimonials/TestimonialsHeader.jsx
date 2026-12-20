@@ -7,11 +7,12 @@ const TestimonialsHeader = () => {
     <div>
       <div className="relative w-full h-[400px] md:h-[500px] lg:h-[750px]">
         <Image
-          src="/assets/shared/testimonials-bg.png"
-          alt="testimonials Bg"
-          layout="fill"
-          objectFit="cover"
-          className="z-0 object-top"
+          src="/assets/shared/testimonials-bg.webp"
+          alt="Testimonials background"
+          fill
+          priority
+          sizes="100vw"
+          className="z-0 object-cover object-top"
         />
 
         <div className="absolute inset-0 flex justify-center items-center z-10">
@@ -19,13 +20,13 @@ const TestimonialsHeader = () => {
             Testimonials
           </p>
         </div>
-        <div className="absolute -bottom-60 right-[12%] hidden lg:block ">
+        <div className="absolute -bottom-60 right-[12%] hidden lg:block">
           <HeaderForm className="bg-white" />
         </div>
       </div>
-      <div className="block md:hidden relative z-30">
+      <div className="block lg:hidden relative z-30">
         <SectionLayout>
-          <HeaderForm className="bg-white max-w-[500px] " />
+          <HeaderForm className="bg-white max-w-[500px]" />
         </SectionLayout>
       </div>
     </div>

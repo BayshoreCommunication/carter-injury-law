@@ -7,13 +7,12 @@ const BlogHeroSection = () => {
     <div>
       <div className="relative w-full h-[300px] md:h-[500px] lg:h-[650px] xl:h-[750px]">
         <Image
-          src="/assets/shared/practice-area-bg.png"
+          src="/assets/shared/practice-area-bg.webp"
           alt="Blog page background"
           fill
           priority
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 1200px"
+          sizes="100vw"
           className="z-0 object-cover w-full h-full object-bottom"
-          quality={85}
           fetchPriority="high"
         />
 

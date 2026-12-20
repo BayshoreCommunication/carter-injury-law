@@ -7,7 +7,7 @@ const HeroSection = () => {
     <div
       className=" w-full"
       style={{
-        backgroundImage: "url('/assets/shared/header-bg.png')",
+        backgroundImage: "url('/assets/shared/header-bg.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         width: "100%",

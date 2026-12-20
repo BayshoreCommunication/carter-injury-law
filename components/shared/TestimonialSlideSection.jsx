@@ -1,103 +1,150 @@
 "use client";
-import React, { useRef, useEffect, useState } from "react";
-import { Swiper, SwiperSlide } from "swiper/react";
-import {
-  Autoplay,
-  Navigation,
-  Pagination,
-  Mousewheel,
-  Keyboard,
-} from "swiper/modules";
-import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
+
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import SectionLayout from "./SectionLayout";
 import { testimonialsData } from "@/config/testimonialsData";
 
-const TestimonialSlideSection = ({ className }) => {
+const AUTOPLAY_INTERVAL_MS = 4000;
+const SWIPE_THRESHOLD_PX = 40;
+
+const TestimonialSlideSection = ({ className = "" }) => {
+  const items = testimonialsData || [];
+  const total = items.length;
   const [sliderIndex, setSliderIndex] = useState(0);
-  const prevButtonRef = useRef(null);
-  const nextButtonRef = useRef(null);
-  const swiperRef = useRef(null);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+  const touchStartRef = useRef(null);
 
   useEffect(() => {
-    if (swiperRef.current && swiperRef.current.swiper) {
-      const swiperInstance = swiperRef.current.swiper;
-      swiperInstance.params.navigation.prevEl = prevButtonRef.current;
-      swiperInstance.params.navigation.nextEl = nextButtonRef.current;
-      swiperInstance.navigation.init();
-      swiperInstance.navigation.update();
-    }
+    if (typeof window === "undefined" || !window.matchMedia) return;
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setPrefersReducedMotion(mq.matches);
+    const onChange = (event) => setPrefersReducedMotion(event.matches);
+    mq.addEventListener?.("change", onChange);
+    return () => mq.removeEventListener?.("change", onChange);
   }, []);
 
-  const testimonialsInfo = testimonialsData?.find(
-    (el, index) => index === sliderIndex
-  );
+  const handlePrev = useCallback(() => {
+    if (total === 0) return;
+    setSliderIndex((prev) => (prev === 0 ? total - 1 : prev - 1));
+  }, [total]);
+
+  const handleNext = useCallback(() => {
+    if (total === 0) return;
+    setSliderIndex((prev) => (prev === total - 1 ? 0 : prev + 1));
+  }, [total]);
+
+  const isPaused = isHovered || isFocused || prefersReducedMotion;
+
+  useEffect(() => {
+    if (isPaused || total <= 1) return;
+    const timer = setInterval(handleNext, AUTOPLAY_INTERVAL_MS);
+    return () => clearInterval(timer);
+  }, [isPaused, total, handleNext]);
+
+  const handleTouchStart = (event) => {
+    const touch = event.touches[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start) return;
+    const touch = event.changedTouches[0];
+    if (!touch) return;
+    const deltaX = start.x - touch.clientX;
+    const deltaY = start.y - touch.clientY;
+    if (
+      Math.abs(deltaX) < SWIPE_THRESHOLD_PX ||
+      Math.abs(deltaX) <= Math.abs(deltaY)
+    ) {
+      return;
+    }
+    if (deltaX > 0) handleNext();
+    else handlePrev();
+  };
+
+  const handleKeyDown = (event) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      handlePrev();
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      handleNext();
+    }
+  };
+
+  const currentTestimonial = items[sliderIndex];
+
+  if (total === 0) return null;
 
   return (
     <div
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Client testimonials"
+      onKeyDown={handleKeyDown}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onFocus={() => setIsFocused(true)}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          setIsFocused(false);
+        }
+      }}
       className={`shadow-[rgba(0,0,0,.5)_0px_0px_10px] my-6 md:my-8 bg-white ${className}`}
     >
       <SectionLayout>
-        <Swiper
-          autoplay={{
-            delay: 2500,
-            disableOnInteraction: false,
+        <div
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          onTouchCancel={() => {
+            touchStartRef.current = null;
           }}
-          ref={swiperRef}
-          cssMode={true}
-          mousewheel={true}
-          keyboard={true}
-          modules={[Autoplay, Navigation, Pagination, Mousewheel, Keyboard]}
-          navigation={{
-            prevEl: prevButtonRef.current,
-            nextEl: nextButtonRef.current,
-          }}
-          onSlideChange={(swiper) => {
-            setSliderIndex(swiper.activeIndex);
-          }}
-          className="mySwiper"
+          className="w-full lg:w-[80%] text-center mx-auto flex flex-col gap-6 lg:gap-10 py-10 min-h-[180px] justify-center"
         >
-          {testimonialsData?.map((el, index) => (
-            <SwiperSlide key={index}>
-              <div className="w-full lg:w-[80%] text-center mx-auto flex flex-col gap-6 lg:gap-10 py-10">
-                <p className="text-lg md:text-2xl lg:text-3xl font-semibold italic">
-                  " {el?.review}"
-                </p>
-              </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+          <p className="text-lg md:text-2xl lg:text-3xl font-semibold italic">
+            &ldquo;{currentTestimonial?.review}&rdquo;
+          </p>
+        </div>
 
         <div className="flex items-center gap-x-8 justify-center mt-4">
           <button
-            ref={prevButtonRef}
-            className="text-gray-500 hover:text-gray-800 p-3 border border-gray-500 rounded-full"
+            type="button"
+            onClick={handlePrev}
+            aria-label="Previous client testimonial"
+            className="text-gray-700 hover:text-gray-950 p-3 border border-gray-600 rounded-full transition-colors"
           >
-            <IoIosArrowBack size={24} />
+            <IoIosArrowBack size={24} aria-hidden="true" />
           </button>
           <div className="flex items-center gap-8 justify-center">
             <div>
               <div className="font-bold text-gray-800 text-center w-[190px]">
-                {testimonialsInfo?.name}
+                {currentTestimonial?.name}
               </div>
               <div className="flex justify-center items-center">
-                {Array(5)
-                  .fill()
-                  .map((_, index) => (
-                    <span key={index} className="text-yellow-500 text-xl">
+                <span className="sr-only">5 out of 5 stars</span>
+                <span aria-hidden="true" className="flex">
+                  {Array.from({ length: 5 }).map((_, index) => (
+                    <span key={index} className="text-yellow-600 text-xl">
                       &#9733;
                     </span>
                   ))}
+                </span>
               </div>
             </div>
           </div>
           <button
-            ref={nextButtonRef}
-            className="text-gray-500 hover:text-gray-800 p-3 border border-gray-500 rounded-full"
+            type="button"
+            onClick={handleNext}
+            aria-label="Next client testimonial"
+            className="text-gray-700 hover:text-gray-950 p-3 border border-gray-600 rounded-full transition-colors"
           >
-            <IoIosArrowForward size={24} />
+            <IoIosArrowForward size={24} aria-hidden="true" />
           </button>
         </div>
       </SectionLayout>

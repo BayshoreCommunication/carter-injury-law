@@ -1,35 +1,27 @@
-"use client";
 import Image from "next/image";
-import { memo } from "react";
 import HeaderForm from "../shared/HeaderForm";
 import SectionLayout from "../shared/SectionLayout";
 
 const HeroSection = () => {
   return (
-    <div className="">
-      <div
-        className=" w-full bg-heroBg"
-        // style={{
-        //   backgroundImage: "url('/assets/homepage/header-bg.png')",
-        //   backgroundSize: "cover",
-        //   backgroundPosition: "center",
-        //   width: "100%",
-        //   height: "auto",
-        // }}
-      >
-        <div className="container pt-4 md:pb-0 md:pt-6 lg:pt-10 ">
-          <div className="grid grid-cols-1 md:grid-cols-2 items-end  justify-between gap-x-20">
+    <div>
+      <div className="w-full bg-heroBg bg-cover bg-center">
+        <div className="container pt-4 md:pb-0 md:pt-6 lg:pt-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 items-end justify-between gap-x-20">
             <div className="flex items-end justify-center">
               <Image
-                src="/assets/homepage/carter.png"
-                alt="robert-johnson-law"
-                className=""
-                height={600}
-                width={600}
+                src="/assets/homepage/carter.webp"
+                alt="David Carter, Tampa Personal Injury Attorney at Carter Injury Law"
+                width={640}
+                height={508}
+                priority
+                fetchPriority="high"
+                sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 600px"
+                className="w-full max-w-[600px] h-auto"
               />
             </div>
 
-            <div className="md:relative top-0  md:top-[90px]  hidden lg:block">
+            <div className="md:relative top-0 md:top-[90px] hidden lg:block">
               <HeaderForm />
             </div>
           </div>
@@ -44,4 +36,4 @@ const HeroSection = () => {
   );
 };
 
-export default memo(HeroSection);
+export default HeroSection;

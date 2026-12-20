@@ -6,7 +6,7 @@ const PracticeAreaInlineCTA = () => {
     <div
       className="w-full rounded-xl overflow-hidden shadow-md px-5 py-6 md:px-7 md:py-7"
       style={{
-        backgroundImage: "url('/assets/shared/cta-bg.png')",
+        backgroundImage: "url('/assets/shared/cta-bg.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
