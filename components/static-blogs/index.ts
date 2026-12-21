@@ -88,6 +88,9 @@ import WhatIfADriverBlamesAPedestrianForTheAccident, {
 import HowToRecognizeNeglectInANursingHomeResident, {
   howToRecognizeNeglectInANursingHomeResident,
 } from "./blogs/how-to-recognize-neglect-in-a-nursing-home-resident";
+import WhenIsTheFollowingDriverLiable, {
+  whenIsTheFollowingDriverLiable,
+} from "./blogs/when-is-the-following-driver-liable";
 
 const staticBlogPostsUnsorted = [
   howAccidentScenePhotosCanStrengthen,
@@ -120,6 +123,7 @@ const staticBlogPostsUnsorted = [
   whenDoesAMedicationErrorBecomeAFloridaMalpracticeClaim,
   whatIfADriverBlamesAPedestrianForTheAccident,
   howToRecognizeNeglectInANursingHomeResident,
+  whenIsTheFollowingDriverLiable,
 ];
 
 export const staticBlogPosts = [...staticBlogPostsUnsorted].sort(
@@ -186,6 +190,7 @@ export const staticBlogComponents = {
     WhatIfADriverBlamesAPedestrianForTheAccident,
   [howToRecognizeNeglectInANursingHomeResident.slug]:
     HowToRecognizeNeglectInANursingHomeResident,
+  [whenIsTheFollowingDriverLiable.slug]: WhenIsTheFollowingDriverLiable,
 };
 
 export function getStaticBlogBySlug(slug: string) {
