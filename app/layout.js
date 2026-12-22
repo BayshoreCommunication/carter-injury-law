@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import MainNavbar from "@/components/MainNavbar";
+import ScrollToTopButton from "@/components/shared/ScrollToTopButton";
 import ThirdPartyScripts from "@/components/shared/ThirdPartyScripts";
 import dynamic from "next/dynamic";
 import { Montserrat } from "next/font/google";
@@ -33,6 +34,7 @@ export default function RootLayout({ children }) {
           <Footer />
         </div>
 
+        <ScrollToTopButton />
         <ThirdPartyScripts />
 
         {/* Facebook Pixel NoScript (raw HTML prevents React 18 eager preload hoisting) */}
