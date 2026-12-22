@@ -35,8 +35,8 @@ const HeroHeader = () => {
         </div>
 
         <div className="max-w-[1320px] mx-auto w-full px-4 sm:px-6 md:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-stretch min-h-[500px] lg:min-h-[560px]">
-            <div className="col-span-12 lg:col-span-6 flex flex-col justify-center pt-4 pb-10 lg:py-20 pr-0 lg:pr-14 order-2 lg:order-1">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-stretch min-h-[520px] lg:min-h-[600px]">
+            <div className="col-span-12 lg:col-span-6 flex flex-col justify-center pt-4 pb-10 lg:pt-16 lg:pb-28 pr-0 lg:pr-14 order-2 lg:order-1">
               <div className="space-y-6 max-w-xl lg:max-w-[380px] xl:max-w-[445px]">
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[46px] font-extrabold text-white lg:text-secondary leading-[1.12] tracking-tight break-words">
                   Tampa Rollover Accident Lawyer,{" "}
@@ -79,8 +79,8 @@ const HeroHeader = () => {
         </div>
       </div>
 
-      <div className="relative w-full z-30 mt-4 lg:-mt-16 px-4 sm:px-6 md:px-8">
-        <div className="max-w-[1320px] mx-auto w-full">
+      <div className="relative w-full z-30 mt-6 lg:-mt-16 px-4 sm:px-6 md:px-8">
+        <div className="max-w-[1520px] mx-auto w-full">
           <FreeEvaluationCard />
         </div>
       </div>

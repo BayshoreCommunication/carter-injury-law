@@ -57,7 +57,7 @@ const WhyRightLawyerSection = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="col-span-12 lg:col-span-5">
-            <div className="relative rounded-[24px] overflow-hidden shadow-2xl bg-slate-900 border border-gray-100 aspect-[16/10]">
+            <div className="relative rounded-[24px] overflow-hidden shadow-2xl bg-slate-900 border border-gray-100 aspect-[16/9]">
               <Image
                 src={evidenceImg.filePath}
                 alt={evidenceImg.altText}

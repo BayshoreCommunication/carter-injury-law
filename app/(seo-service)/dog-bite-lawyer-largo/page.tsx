@@ -16,6 +16,7 @@ import TestimonialsSection from "@/components/seo-service/dog-bite-lawyer-largo/
 import StatuteOfLimitationsSection from "@/components/seo-service/dog-bite-lawyer-largo/StatuteOfLimitationsSection";
 import FinalCTASection from "@/components/seo-service/dog-bite-lawyer-largo/FinalCTASection";
 import FAQSection from "@/components/seo-service/dog-bite-lawyer-largo/FAQSection";
+import CallToAction from "@/components/shared/CallToAction";
 
 const canonicalUrl = "https://www.carterinjurylaw.com/dog-bite-lawyer-largo";
 const metaTitle = "Dog Bite Lawyer Largo | Carter Injury Law";
@@ -204,18 +205,23 @@ export default function DogBiteLawyerLargoPage() {
       <HeroHeader />
       <CommonCausesSection />
       <WhyRightLawyerSection />
+      <CallToAction />
       <LiabilityLawsSection />
       <AccountableOutcomesSection />
       <MistakesSection />
+      <CallToAction />
       <DedicatedCounselSection />
       <EstablishedLegalProcessSection />
       <JusticeSecuredSection />
+      <CallToAction />
       <WhyChooseUsSection />
       <CompensationTypesSection />
       <CasesWeHandleSection />
+      <CallToAction />
       <LargoOfficeSection />
       <TestimonialsSection />
       <StatuteOfLimitationsSection />
+      <CallToAction />
       <FinalCTASection />
       <FAQSection />
     </main>

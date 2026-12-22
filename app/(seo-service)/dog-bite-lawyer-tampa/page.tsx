@@ -16,6 +16,7 @@ import TestimonialsSection from "@/components/seo-service/dog-bite-lawyer-tampa/
 import StatuteOfLimitationsSection from "@/components/seo-service/dog-bite-lawyer-tampa/StatuteOfLimitationsSection";
 import FinalCTASection from "@/components/seo-service/dog-bite-lawyer-tampa/FinalCTASection";
 import FAQSection from "@/components/seo-service/dog-bite-lawyer-tampa/FAQSection";
+import CallToAction from "@/components/shared/CallToAction";
 
 const canonicalUrl = "https://www.carterinjurylaw.com/dog-bite-lawyer-tampa";
 const metaTitle = "Dog Bite Lawyer Tampa | Carter Injury Law";
@@ -204,18 +205,23 @@ export default function DogBiteLawyerTampaPage() {
       <HeroHeader />
       <CommonCausesSection />
       <WhyRightLawyerSection />
+      <CallToAction />
       <LiabilityLawsSection />
       <AccountableOutcomesSection />
       <MistakesSection />
+      <CallToAction />
       <DedicatedCounselSection />
       <EstablishedLegalProcessSection />
       <JusticeSecuredSection />
+      <CallToAction />
       <WhyChooseUsSection />
       <CompensationTypesSection />
       <CasesWeHandleSection />
+      <CallToAction />
       <TampaOfficeSection />
       <TestimonialsSection />
       <StatuteOfLimitationsSection />
+      <CallToAction />
       <FinalCTASection />
       <FAQSection />
     </main>

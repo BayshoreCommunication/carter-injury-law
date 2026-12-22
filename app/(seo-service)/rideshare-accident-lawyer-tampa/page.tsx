@@ -16,6 +16,7 @@ import TestimonialsSection from "@/components/seo-service/rideshare-accident-law
 import StatuteOfLimitationsSection from "@/components/seo-service/rideshare-accident-lawyer-tampa/StatuteOfLimitationsSection";
 import FinalCTASection from "@/components/seo-service/rideshare-accident-lawyer-tampa/FinalCTASection";
 import FAQSection from "@/components/seo-service/rideshare-accident-lawyer-tampa/FAQSection";
+import CallToAction from "@/components/shared/CallToAction";
 
 const canonicalUrl =
   "https://www.carterinjurylaw.com/rideshare-accident-lawyer-tampa";
@@ -205,18 +206,23 @@ export default function RideshareAccidentLawyerTampaPage() {
       <HeroHeader />
       <CommonCausesSection />
       <WhyRightLawyerSection />
+      <CallToAction />
       <LiabilityLawsSection />
       <AccountableOutcomesSection />
       <MistakesSection />
+      <CallToAction />
       <DedicatedCounselSection />
       <EstablishedLegalProcessSection />
       <CaseResultsSection />
+      <CallToAction />
       <WhyChooseUsSection />
       <CompensationTypesSection />
       <CasesWeHandleSection />
+      <CallToAction />
       <TampaOfficeSection />
       <TestimonialsSection />
       <StatuteOfLimitationsSection />
+      <CallToAction />
       <FinalCTASection />
       <FAQSection />
     </main>
