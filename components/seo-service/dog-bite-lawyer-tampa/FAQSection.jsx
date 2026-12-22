@@ -44,33 +44,39 @@ const FAQSection = () => {
         <div className="max-w-4xl mx-auto space-y-4">
           {faqs.map((item, idx) => {
             const isOpen = openIndex === idx;
+            const panelId = `tampa-dog-bite-faq-panel-${idx}`;
             return (
               <div
                 key={item.question}
                 className="bg-white rounded-[20px] border border-gray-200/80 shadow-sm overflow-hidden transition-all duration-200"
               >
-                <button
-                  type="button"
-                  onClick={() => toggleFAQ(idx)}
-                  aria-expanded={isOpen}
-                  className="w-full p-6 text-left flex items-center justify-between gap-4 font-extrabold text-secondary text-base sm:text-lg hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary/30"
-                >
-                  <h3>{item.question}</h3>
-                  <span
-                    aria-hidden="true"
-                    className={`w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center shrink-0 transition-transform duration-300 ${
-                      isOpen ? "rotate-180 bg-red-50 text-primary" : "text-gray-500"
-                    }`}
+                <h3>
+                  <button
+                    type="button"
+                    onClick={() => toggleFAQ(idx)}
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    className="w-full p-6 text-left flex items-center justify-between gap-4 font-extrabold text-secondary text-base sm:text-lg hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary/30"
                   >
-                    <ChevronDown className="w-5 h-5" />
-                  </span>
-                </button>
+                    <span>{item.question}</span>
+                    <span
+                      aria-hidden="true"
+                      className={`w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center shrink-0 transition-transform duration-300 ${
+                        isOpen ? "rotate-180 bg-red-50 text-primary" : "text-gray-500"
+                      }`}
+                    >
+                      <ChevronDown className="w-5 h-5" />
+                    </span>
+                  </button>
+                </h3>
 
-                {isOpen && (
-                  <div className="px-6 pb-6 pt-3 text-gray-600 text-sm sm:text-base leading-relaxed font-medium border-t border-gray-100">
-                    {item.answer}
-                  </div>
-                )}
+                <div
+                  id={panelId}
+                  hidden={!isOpen}
+                  className="px-6 pb-6 pt-3 text-gray-600 text-sm sm:text-base leading-relaxed font-medium border-t border-gray-100"
+                >
+                  {item.answer}
+                </div>
               </div>
             );
           })}

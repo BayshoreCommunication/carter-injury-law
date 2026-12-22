@@ -45,8 +45,8 @@ export const metadata = {
     siteName: "Carter Injury Law",
     images: [
       {
-        url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-dog-bite-attorney-reviewing-medical-claim-law.webp",
-        alt: "Tampa personal injury lawyer reviewing dog bite medical records and insurance policy coverage during a consultation",
+        url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-florida-dog-bite-lawyer-downtown-skyline-view.webp",
+        alt: "Tampa Florida skyline banner representing Carter Injury Law legal advocacy for dog bite and animal attack injury victims",
       },
     ],
   },
@@ -72,10 +72,10 @@ const jsonLd = {
       about: { "@id": `${canonicalUrl}#service` },
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-dog-bite-attorney-reviewing-medical-claim-law.webp",
-        name: "Tampa Dog Bite Attorney Reviewing Injury Claim Options",
+        url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-florida-dog-bite-lawyer-downtown-skyline-view.webp",
+        name: "Tampa Florida Dog Bite Lawyer Legal Advocacy Skyline",
         description:
-          "Experienced legal representation protects Tampa dog bite victims from adjuster disputes, recorded statement traps, and undervalued early settlements that omit future scarring care.",
+          "Carter Injury Law helps Tampa dog bite victims pursue full compensation for emergency room care, reconstructive surgery, lost income, and lasting emotional trauma under Florida Statute 767.04.",
       },
     },
     {

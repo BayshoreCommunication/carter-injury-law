@@ -139,11 +139,18 @@ const WhyChooseUsSection = () => {
         {/* Comparison Table from Google Doc */}
         <div className="mt-14 overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
           <table className="min-w-[680px] w-full border-collapse bg-white text-left text-sm md:text-base">
+            <caption className="sr-only">
+              Comparison of Unrepresented Claims and Representation From Carter Injury Law
+            </caption>
             <thead className="bg-[#1E2538] text-white">
               <tr>
-                <th className="px-6 py-4 font-bold">Claim Factor</th>
-                <th className="px-6 py-4 font-bold">Unrepresented Claims</th>
-                <th className="px-6 py-4 font-bold">
+                <th scope="col" className="px-6 py-4 font-bold">
+                  Claim Factor
+                </th>
+                <th scope="col" className="px-6 py-4 font-bold">
+                  Unrepresented Claims
+                </th>
+                <th scope="col" className="px-6 py-4 font-bold">
                   Representation From Carter Injury Law
                 </th>
               </tr>
@@ -154,9 +161,12 @@ const WhyChooseUsSection = () => {
                   key={row.factor}
                   className={idx % 2 === 0 ? "bg-white" : "bg-[#faf9f6]"}
                 >
-                  <td className="px-6 py-4 font-bold text-secondary">
+                  <th
+                    scope="row"
+                    className="px-6 py-4 font-bold text-secondary"
+                  >
                     {row.factor}
-                  </td>
+                  </th>
                   <td className="px-6 py-4 text-gray-600 font-medium">
                     {row.unrepresented}
                   </td>

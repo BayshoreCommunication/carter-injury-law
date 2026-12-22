@@ -18,9 +18,15 @@ const validate = (values) => {
   if (!values.name.trim()) {
     errors.name = "Full name is required!";
   }
-  if (!values.phone.trim()) {
+  const phoneTrimmed = values.phone.trim();
+  const phoneDigits = phoneTrimmed.replace(/\D/g, "");
+  if (!phoneTrimmed) {
     errors.phone = "Phone number is required!";
-  } else if (!PHONE_REGEX.test(values.phone.trim())) {
+  } else if (
+    !PHONE_REGEX.test(phoneTrimmed) ||
+    phoneDigits.length < 10 ||
+    phoneDigits.length > 15
+  ) {
     errors.phone = "This is not a valid phone number!";
   }
   if (!values.email.trim()) {
@@ -123,12 +129,19 @@ const FreeEvaluationCard = ({ className = "" }) => {
                     setEmailForm((prev) => ({ ...prev, name: e.target.value }))
                   }
                   aria-invalid={Boolean(formErrors.name)}
+                  aria-describedby={
+                    formErrors.name ? `${formId}-name-error` : undefined
+                  }
                   className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                     formErrors.name ? "border-primary" : "border-gray-200"
                   } rounded-xl text-secondary text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary`}
                 />
                 {formErrors.name && (
-                  <p role="alert" className="text-primary text-xs mt-1 font-medium">
+                  <p
+                    id={`${formId}-name-error`}
+                    role="alert"
+                    className="text-primary text-xs mt-1 font-medium"
+                  >
                     {formErrors.name}
                   </p>
                 )}
@@ -151,12 +164,19 @@ const FreeEvaluationCard = ({ className = "" }) => {
                     setEmailForm((prev) => ({ ...prev, phone: e.target.value }))
                   }
                   aria-invalid={Boolean(formErrors.phone)}
+                  aria-describedby={
+                    formErrors.phone ? `${formId}-phone-error` : undefined
+                  }
                   className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                     formErrors.phone ? "border-primary" : "border-gray-200"
                   } rounded-xl text-secondary text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary`}
                 />
                 {formErrors.phone && (
-                  <p role="alert" className="text-primary text-xs mt-1 font-medium">
+                  <p
+                    id={`${formId}-phone-error`}
+                    role="alert"
+                    className="text-primary text-xs mt-1 font-medium"
+                  >
                     {formErrors.phone}
                   </p>
                 )}
@@ -180,12 +200,19 @@ const FreeEvaluationCard = ({ className = "" }) => {
                   setEmailForm((prev) => ({ ...prev, email: e.target.value }))
                 }
                 aria-invalid={Boolean(formErrors.email)}
+                aria-describedby={
+                  formErrors.email ? `${formId}-email-error` : undefined
+                }
                 className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                   formErrors.email ? "border-primary" : "border-gray-200"
                 } rounded-xl text-secondary text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary`}
               />
               {formErrors.email && (
-                <p role="alert" className="text-primary text-xs mt-1 font-medium">
+                <p
+                  id={`${formId}-email-error`}
+                  role="alert"
+                  className="text-primary text-xs mt-1 font-medium"
+                >
                   {formErrors.email}
                 </p>
               )}

@@ -1,6 +1,6 @@
 {
   "description": "Centralized JSON image configuration for all 12 SEO Service folders in components/seo-service",
-  "servicesCount": 18,
+  "servicesCount": 20,
   "services": {
     "bus-accidents-lawyer-largo": {
       "folderSlug": "bus-accidents-lawyer-largo",
@@ -3883,7 +3883,10 @@
       ]
     },
     "dog-bite-lawyer-tampa": {
-      "serviceName": "Dog Bite Lawyer Tampa",
+      "folderSlug": "dog-bite-lawyer-tampa",
+      "location": "Tampa, FL",
+      "topic": "Dog Bite Lawyer",
+      "totalImages": 10,
       "images": [
         {
           "sequence": 1,
@@ -3991,9 +3994,117 @@
           "component": "FinalCTASection",
           "filePath": "/assets/seo-service/dog-bite-lawyer-tampa/carter-injury-law-dog-bite-legal-team-tampa-florida.webp",
           "altText": "Carter Injury Law legal team standing ready to advocate for Tampa Florida dog bite victims seeking free consultations",
-          "title": "Carter Injury Law Dog Bite Legal Team Tampa Florida FL",
+          "title": "Carter Injury Law Dog Bite Legal Team in Tampa Florida",
           "description": "Contact Carter Injury Law in Tampa or Largo for a free confidential dog bite consultation and committed representation to pursue full financial compensation.",
-          "caption": "Carter Injury Law Dog Bite Legal Team Tampa Florida FL"
+          "caption": "Carter Injury Law Dog Bite Legal Team in Tampa Florida"
+        }
+      ]
+    },
+    "dog-bite-lawyer-largo": {
+      "folderSlug": "dog-bite-lawyer-largo",
+      "location": "Largo, FL",
+      "topic": "Dog Bite Lawyer",
+      "totalImages": 10,
+      "images": [
+        {
+          "sequence": 1,
+          "section": "Hero Banner",
+          "fileName": "largo-florida-dog-bite-lawyer-downtown-skyline-view.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-florida-dog-bite-lawyer-downtown-skyline-view.webp",
+          "altText": "Largo Florida skyline banner representing Carter Injury Law legal advocacy for dog bite and animal attack injury victims",
+          "title": "Largo Florida Dog Bite Lawyer Legal Advocacy Skyline",
+          "caption": "Largo Florida Dog Bite Lawyer Legal Advocacy Skyline",
+          "description": "Carter Injury Law guides Largo and Pinellas County families through complex dog bite and dangerous animal attack claims under Florida law to pursue fair financial compensation."
+        },
+        {
+          "sequence": 2,
+          "section": "Hero Portrait",
+          "fileName": "david-carter-largo-florida-dog-bite-injury-attorney.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/david-carter-largo-florida-dog-bite-injury-attorney.webp",
+          "altText": "Portrait of attorney David Carter of Carter Injury Law representing injured dog bite victims across Largo and Pinellas",
+          "title": "David Carter Largo Florida Dog Bite Injury Attorney",
+          "caption": "David Carter Largo Florida Dog Bite Injury Attorney",
+          "description": "Attorney David Carter holds Florida Bar Number 120889 and personally oversees Largo dog bite claims from the West Bay Drive satellite office to pursue full victim compensation."
+        },
+        {
+          "sequence": 3,
+          "section": "Common Causes - Grooming and Boarding",
+          "fileName": "largo-pet-grooming-boarding-dog-bite-safety-hazards.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-pet-grooming-boarding-dog-bite-safety-hazards.webp",
+          "altText": "Anxious large dog barking defensively inside a busy Largo Florida pet grooming and boarding facility near metal kennels",
+          "title": "Largo Pet Grooming and Boarding Dog Bite Hazards FL",
+          "caption": "Largo Pet Grooming and Boarding Dog Bite Hazards FL",
+          "description": "Improper temperament screening, rushed restraint procedures, and mixing incompatible dogs inside busy Largo grooming salons and boarding kennels can cause preventable bite injuries."
+        },
+        {
+          "sequence": 4,
+          "section": "Common Causes - Commercial Dog Walking",
+          "fileName": "largo-commercial-dog-walking-leash-bite-injury-risk.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-commercial-dog-walking-leash-bite-injury-risk.webp",
+          "altText": "Distracted commercial dog walker with tangled leashes as an energetic dog lunges toward a pedestrian on a Largo sidewalk",
+          "title": "Largo Commercial Dog Walking Leash Bite Injury Risk",
+          "caption": "Largo Commercial Dog Walking Leash Bite Injury Risk",
+          "description": "Commercial dog walkers handling multiple energetic pets with tangled retractable leashes or weak collars on Largo sidewalks risk losing control and exposing passersby to severe bites."
+        },
+        {
+          "sequence": 5,
+          "section": "Common Causes - Animal Confrontations",
+          "fileName": "largo-off-leash-park-dog-fight-bite-injury-incident.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-off-leash-park-dog-fight-bite-injury-incident.webp",
+          "altText": "Aggressive off-leash dog confronting a leashed dog on a sunny Largo park walkway while a concerned owner pulls back safely",
+          "title": "Largo Off-Leash Park Dog Fight Bite Injury Incident",
+          "caption": "Largo Off-Leash Park Dog Fight Bite Injury Incident",
+          "description": "Aggressive off-leash dogs spark sudden confrontations at Largo neighborhood parks and walkways, leaving owners with severe hand lacerations and tendon injuries while protecting pets."
+        },
+        {
+          "sequence": 6,
+          "section": "Common Causes - Outdoor Dining",
+          "fileName": "largo-outdoor-patio-dining-dog-bite-premises-hazard.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-outdoor-patio-dining-dog-bite-premises-hazard.webp",
+          "altText": "Anxious dog barking near tightly spaced outdoor patio tables at a pet-friendly Largo Florida cafe as a patron steps back",
+          "title": "Largo Outdoor Dining Patio Dog Bite Premises Hazard",
+          "caption": "Largo Outdoor Dining Patio Dog Bite Premises Hazard",
+          "description": "Tight table spacing, dropped food, and heavy foot traffic at pet-friendly Largo patios and cafes can startle unrestrained reactive dogs and expose patrons and staff to sudden bites."
+        },
+        {
+          "sequence": 7,
+          "section": "Common Causes - Parked Vehicles",
+          "fileName": "largo-parked-vehicle-window-dog-bite-ambush-hazards.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-parked-vehicle-window-dog-bite-ambush-hazards.webp",
+          "altText": "Protective dog lunging out of a partially lowered SUV window toward a startled shopper walking through a Largo parking lot",
+          "title": "Largo Parked Vehicle Window Dog Bite Ambush Hazards",
+          "caption": "Largo Parked Vehicle Window Dog Bite Ambush Hazards",
+          "description": "Drivers leaving protective dogs inside parked cars with lowered windows or unlocked doors at Largo shopping centers expose unsuspecting pedestrians to sudden facial and arm bite wounds."
+        },
+        {
+          "sequence": 8,
+          "section": "Why Legal Representation",
+          "fileName": "largo-dog-bite-attorney-reviewing-medical-claim-law.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/largo-dog-bite-attorney-reviewing-medical-claim-law.webp",
+          "altText": "Largo personal injury lawyer reviewing dog bite medical records, rabies files, and insurance policies during case review",
+          "title": "Largo Dog Bite Attorney Reviewing Injury Claim Case",
+          "caption": "Largo Dog Bite Attorney Reviewing Injury Claim Case",
+          "description": "Early legal representation protects Largo dog bite victims from false provocation arguments, hidden vaccination histories, overlooked nerve damage, and broad settlement release traps."
+        },
+        {
+          "sequence": 9,
+          "section": "Why Choose Carter Injury Law",
+          "fileName": "direct-attorney-communication-largo-dog-bite-claims.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/direct-attorney-communication-largo-dog-bite-claims.webp",
+          "altText": "Attorney David Carter speaking directly with an injured Largo client about Pinellas County dog bite liability and recovery",
+          "title": "Direct Attorney Communication Largo Dog Bite Claims",
+          "caption": "Direct Attorney Communication Largo Dog Bite Claims",
+          "description": "Carter Injury Law provides direct attorney oversight, local Largo satellite office consultations, contingency fee representation, and trial preparation for Pinellas County bite claims."
+        },
+        {
+          "sequence": 10,
+          "section": "Dedicated Legal Counsel",
+          "fileName": "carter-injury-law-dog-bite-legal-team-largo-florida.webp",
+          "filePath": "/assets/seo-service/dog-bite-lawyer-largo/carter-injury-law-dog-bite-legal-team-largo-florida.webp",
+          "altText": "Carter Injury Law legal team standing ready to represent Largo Florida residents in serious dog bite and injury claims",
+          "title": "Carter Injury Law Dog Bite Legal Team Largo Florida",
+          "caption": "Carter Injury Law Dog Bite Legal Team Largo Florida",
+          "description": "Carter Injury Law brings over a decade of focused personal injury experience to Pinellas County families, investigating Pinellas Animal Services records and every insurance policy."
         }
       ]
     }
