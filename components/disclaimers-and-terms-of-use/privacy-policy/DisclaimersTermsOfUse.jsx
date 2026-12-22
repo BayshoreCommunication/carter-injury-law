@@ -37,25 +37,30 @@ const DisclaimersTermsOfUse = () => {
   return (
     <>
       <style>{css}</style>
-      <SectionLayout>
+      <SectionLayout bg="mt-10 lg:mt-22">
         <div className='text-center md:text-left text-md md:text-xl'>
+          <div className='my-2'>
+            <h1 className='text-stone-950 !font-semibold text-3xl md:text-5xl mt-10 lg:mt-20 mb-10 text-center uppercase'>
+              Disclaimers and Terms of Use
+            </h1>
+          </div>
           <div className='my-2'>
             <p className='text-lg text-stone-950 text-center md:text-left'>
               Last updated July 08, 2024
             </p>
           </div>
           <div className=''>
-            <h5 className='text-stone-950 font-bold text-xl md:text-2xl  text-center md:text-left'>
+            <h2 className='text-stone-950 font-bold text-xl md:text-2xl  text-center md:text-left'>
               Consumer CoTrip Law, P.A.unication
-            </h5>
+            </h2>
             <p className='text-lg text-stone-950 text-center md:text-left'>
               {`To ensure that consumers’ inquiries are handled accurately, courteously, and promptly, phone calls between you and Trip Law, P.A. or any of our affiliates, agents, case managers, paralegals, and/or attorneys may be recorded. We may from time to time make calls and/or send text messages to you at any telephone number associated with your account. The manner in which these calls or text (SMS) messages are made to you may include, but is not limited to, the use of prerecorded/artificial voice messages and/or an automatic telephone dialing system. You certify, warrant, and represent that the telephone numbers you have provided to us are your contact numbers. You represent that you are permitted to receive calls at each of the telephone numbers you have provided to us. You agree that Trip Law, P.A. may send emails to you at any email address you provide us, or use other electronic means of coTrip Law, P.A.unication to the extent permitted by law.`}
             </p>
           </div>
           <div className=''>
-            <h5 className='text-stone-950 font-bold text-xl md:text-2xl  text-center md:text-left'>
+            <h2 className='text-stone-950 font-bold text-xl md:text-2xl  text-center md:text-left'>
               Content Is Information Only, Not Advice
-            </h5>
+            </h2>
             <p className='text-lg text-stone-950 text-center md:text-left'>
               {`Thank you for visiting the web site of Trip Law, P.A., P.A. These
               Terms of Use ("Terms of Use" or “Terms”) are a legal and binding
