@@ -40,15 +40,15 @@ const PrivacyPolicy = () => {
       <SectionLayout bg="mt-10 lg:mt-22">
         <div className="text-center md:text-left text-md md:text-xl">
           <div className="my-2">
-            <h2
+            <h1
               className={`text-stone-950 !font-semibold text-3xl md:text-5xl mt-10 lg:mt-20 mb-10  text-center  uppercase`}
             >
               Privacy Policy
-            </h2>
+            </h1>
           </div>
           <div className="flex flex-col gap-4">
             <p className="text-lg text-stone-950 text-center md:text-left">
-              Your privacy is important to us. It is Carter Injury Law, PA's
+              Your privacy is important to us. It is Carter Injury Law, PA&apos;s
               policy to respect your privacy and comply with any applicable law
               and regulation regarding any personal information we may collect
               about you, including across our website,{" "}
@@ -71,9 +71,9 @@ const PrivacyPolicy = () => {
               Policy does not apply to any of your activities after you leave
               our site. This policy is effective as of 22 June 2022.
             </p>
-            <p className="text-lg text-stone-950 text-center md:text-left font-semibold">
+            <h2 className="text-lg text-stone-950 text-center md:text-left font-semibold">
               Last updated: 9 December 2022
-            </p>
+            </h2>
             <p className="text-lg text-stone-950 text-center md:text-left">
               Information We Collect: Information we collect falls into one of
               two categories: “voluntarily provided” information and
@@ -84,9 +84,9 @@ const PrivacyPolicy = () => {
               information automatically sent by your devices in the course of
               accessing our products and services.
             </p>
-            <p className="text-lg text-stone-950 text-center md:text-left font-semibold">
+            <h2 className="text-lg text-stone-950 text-center md:text-left font-semibold">
               Log Data
-            </p>
+            </h2>
             <p className="text-lg text-stone-950 text-center md:text-left">
               When you visit our website, our servers may automatically log the
               standard data provided by your web browser. It may include your

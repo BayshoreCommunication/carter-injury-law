@@ -16,14 +16,23 @@ const CookiePolicy = () => {
           <div className="flex flex-col gap-4">
             <p className="text-lg text-stone-950 text-center md:text-left">
               We use cookies to help improve your experience of our website at
-              https://www.carterinjurylaw.com. This cookie policy is part of
-              Carter Injury Law, PA's privacy policy. It covers the use of
+              <Link
+                className="text-primary"
+                href="https://www.carterinjurylaw.com"
+              >https://www.carterinjurylaw.com</Link>
+              This cookie policy is part of
+              Carter Injury Law, PA&apos;s privacy policy. It covers the use of
               cookies between your device and our site. We also provide basic
               information on third-party services we may use, who may also use
               cookies as part of their service. This policy does not cover their
               cookies. If you don’t wish to accept cookies from us, you should
               instruct your browser to refuse cookies from
-              https://www.carterinjurylaw.com. In such a case, we may be unable
+
+              <Link
+                className="text-primary"
+                href="https://www.carterinjurylaw.com"
+              >https://www.carterinjurylaw.com</Link>
+              In such a case, we may be unable
               to provide you with some of your desired content and services.
             </p>
             <p className="text-lg text-stone-950 text-center md:text-left">

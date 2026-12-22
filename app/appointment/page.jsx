@@ -4,12 +4,16 @@ import HeroSection from "@/components/appointment/HeroSection";
 
 // metadata
 export const metadata = {
-  title: "",
-  description: "",
+  title: "Book Your Free Injury Case Evaluation With a Tampa Lawyer",
+  description:
+    "Hurt in an accident? Book a free, confidential case evaluation with Carter Injury Law in Tampa. Call (813) 922-0228 or schedule online. No fee unless we win.",
   alternates: {
     canonical: "/appointment",
   },
   openGraph: {
+    title: "Book Your Free Injury Case Evaluation With a Tampa Lawyer",
+    description:
+      "Hurt in an accident? Book a free, confidential case evaluation with Carter Injury Law in Tampa. Call (813) 922-0228 or schedule online. No fee unless we win.",
     images: "/opengraph-image.jpg",
   },
 };
