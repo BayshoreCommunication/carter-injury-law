@@ -46,7 +46,7 @@ export const metadata = {
     images: [
       {
         url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-florida-dog-bite-lawyer-downtown-skyline-view.webp",
-        alt: "Tampa Florida skyline banner representing Carter Injury Law legal advocacy for dog bite and animal attack injury victims",
+        alt: "Downtown Tampa Florida skyline banner representing Carter Injury Law legal support for dog bite victims in Hillsborough",
       },
     ],
   },
@@ -73,9 +73,9 @@ const jsonLd = {
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: "https://www.carterinjurylaw.com/assets/seo-service/dog-bite-lawyer-tampa/tampa-florida-dog-bite-lawyer-downtown-skyline-view.webp",
-        name: "Tampa Florida Dog Bite Lawyer Legal Advocacy Skyline",
+        name: "Tampa Dog Bite Lawyer Downtown Skyline Legal Banner FL",
         description:
-          "Carter Injury Law helps Tampa dog bite victims pursue full compensation for emergency room care, reconstructive surgery, lost income, and lasting emotional trauma under Florida Statute 767.04.",
+          "Carter Injury Law represents dog attack victims across Tampa, Florida and Hillsborough County, pursuing full financial compensation for serious bite wounds, scarring, and lost wages.",
       },
     },
     {

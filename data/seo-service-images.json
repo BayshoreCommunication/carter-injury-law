@@ -1,6 +1,6 @@
 {
-  "description": "Centralized JSON image configuration for all 12 SEO Service folders in components/seo-service",
-  "servicesCount": 20,
+  "description": "Centralized image metadata mapping for all 22 SEO Service folders in Carter Injury Law.",
+  "servicesCount": 22,
   "services": {
     "bus-accidents-lawyer-largo": {
       "folderSlug": "bus-accidents-lawyer-largo",
@@ -4105,6 +4105,274 @@
           "title": "Carter Injury Law Dog Bite Legal Team Largo Florida",
           "caption": "Carter Injury Law Dog Bite Legal Team Largo Florida",
           "description": "Carter Injury Law brings over a decade of focused personal injury experience to Pinellas County families, investigating Pinellas Animal Services records and every insurance policy."
+        }
+      ]
+    },
+    "rollover-accident-lawyer-tampa": {
+      "folderSlug": "rollover-accident-lawyer-tampa",
+      "location": "Tampa, FL",
+      "topic": "Rollover Accident Lawyer",
+      "totalImages": 10,
+      "images": [
+        {
+          "sequence": 1,
+          "id": "rollover-tampa-hero-banner",
+          "component": "HeroHeader",
+          "section": "Hero Banner",
+          "fileName": "tampa-rollover-accident-lawyer-downtown-skyline-fl.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-rollover-accident-lawyer-downtown-skyline-fl.webp",
+          "altText": "Downtown Tampa Florida skyline banner representing Carter Injury Law advocacy for victims of serious rollover crashes",
+          "title": "Tampa Rollover Accident Lawyer Downtown Skyline Banner",
+          "caption": "Tampa Rollover Accident Lawyer Downtown Skyline Banner",
+          "description": "Carter Injury Law represents injured Tampa drivers and passengers after serious rollover collisions, investigating crash physics, vehicle defects, and negligent drivers."
+        },
+        {
+          "sequence": 2,
+          "id": "rollover-tampa-david-carter",
+          "component": "HeroHeader",
+          "section": "Hero Portrait",
+          "fileName": "david-carter-tampa-florida-rollover-accident-attorney.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/david-carter-tampa-florida-rollover-accident-attorney.webp",
+          "altText": "Portrait of attorney David Carter of Carter Injury Law representing injured rollover crash victims across Tampa Bay",
+          "title": "David Carter Tampa Florida Rollover Accident Attorney",
+          "caption": "David Carter Tampa Florida Rollover Accident Attorney",
+          "description": "Founder David Carter brings over 10 years of personal injury experience under Florida Bar Number 120889, representing Tampa families in complex rollover accident claims."
+        },
+        {
+          "sequence": 3,
+          "id": "rollover-tampa-highway-curve",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Highway Curves",
+          "fileName": "tampa-highway-exit-ramp-curve-suv-rollover-hazards.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-highway-exit-ramp-curve-suv-rollover-hazards.webp",
+          "altText": "High-profile SUV rounding a sharp elevated Tampa highway exit ramp with dark tire skid marks along concrete barriers",
+          "title": "Tampa Highway Exit Ramp Curve SUV Rollover Hazards FL",
+          "caption": "Tampa Highway Exit Ramp Curve SUV Rollover Hazards FL",
+          "description": "High speeds and sharp overcorrections on curved Interstate 275 and Interstate 4 exit ramps in Tampa push tall SUVs and pickup trucks past their rollover stability limits."
+        },
+        {
+          "sequence": 4,
+          "id": "rollover-tampa-tire-blowout",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Tire Blowouts",
+          "fileName": "tampa-highway-tire-blowout-tread-separation-rollover.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-highway-tire-blowout-tread-separation-rollover.webp",
+          "altText": "Shredded rubber tire tread carcass beside a disabled SUV wheel on a sunny Tampa Florida interstate asphalt shoulder",
+          "title": "Tampa Highway Tire Blowout Tread Separation Rollover",
+          "caption": "Tampa Highway Tire Blowout Tread Separation Rollover",
+          "description": "Worn rubber, low pressure, or manufacturing defects trigger sudden tread separation on hot Tampa highways, causing violent swerving and dangerous high-speed rollovers."
+        },
+        {
+          "sequence": 5,
+          "id": "rollover-tampa-side-impact",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Side Impact",
+          "fileName": "tampa-intersection-side-impact-suv-rollover-crashes.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-intersection-side-impact-suv-rollover-crashes.webp",
+          "altText": "Tilted silver SUV tipped on its side with deployed airbags at a multi-lane Tampa intersection marked by orange cones",
+          "title": "Tampa Intersection Side-Impact SUV Rollover Crashes",
+          "caption": "Tampa Intersection Side-Impact SUV Rollover Crashes",
+          "description": "Side-impact T-bone crashes at busy Hillsborough County intersections generate intense lateral forces that destabilize high-profile passenger vehicles and tip them over."
+        },
+        {
+          "sequence": 6,
+          "id": "rollover-tampa-roadside-shoulder",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Roadside Departures",
+          "fileName": "tampa-interstate-roadside-shoulder-rollover-hazards.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-interstate-roadside-shoulder-rollover-hazards.webp",
+          "altText": "Vehicles traveling along Interstate 275 in Tampa near highway lane edges and roadside shoulder drop-off hazards",
+          "title": "Tampa Interstate Roadside Shoulder Rollover Hazards",
+          "caption": "Tampa Interstate Roadside Shoulder Rollover Hazards",
+          "description": "Roadside departures onto soft dirt shoulders, deep ruts, or uneven highway edges catch wheel rims and trip vehicles into sudden violent rollover crashes across Tampa."
+        },
+        {
+          "sequence": 7,
+          "id": "rollover-tampa-commercial-cargo",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Shifting Cargo",
+          "fileName": "tampa-commercial-truck-shifting-cargo-rollover-crash.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-commercial-truck-shifting-cargo-rollover-crash.webp",
+          "altText": "Commercial flatbed semi-truck carrying uneven unsecured freight beside passenger SUVs on a sunny Tampa Florida highway",
+          "title": "Tampa Commercial Truck Shifting Cargo Rollover Crash",
+          "caption": "Tampa Commercial Truck Shifting Cargo Rollover Crash",
+          "description": "Unsecured or improperly balanced freight inside semi-trucks and box trucks shifts abruptly during turns or braking, causing commercial rigs to overturn into Tampa traffic."
+        },
+        {
+          "sequence": 8,
+          "id": "rollover-tampa-crash-report",
+          "component": "WhyRightLawyerSection",
+          "section": "Why Legal Representation",
+          "fileName": "tampa-rollover-crash-report-evidence-claim-analysis.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/tampa-rollover-crash-report-evidence-claim-analysis.webp",
+          "altText": "Detailed review of a motor vehicle accident report and technical injury claim documentation after a Tampa rollover",
+          "title": "Tampa Rollover Crash Report Evidence Claim Analysis",
+          "caption": "Tampa Rollover Crash Report Evidence Claim Analysis",
+          "description": "Thorough legal analysis challenges incomplete single-vehicle police reports, interprets suspension and roof crush patterns, and coordinates multiple auto and defect policies."
+        },
+        {
+          "sequence": 9,
+          "id": "rollover-tampa-legal-team",
+          "component": "DedicatedCounselSection",
+          "section": "Dedicated Legal Counsel",
+          "fileName": "carter-injury-law-rollover-accident-legal-team-tampa.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/carter-injury-law-rollover-accident-legal-team-tampa.webp",
+          "altText": "Attorney David Carter and the Carter Injury Law legal team standing inside their Tampa personal injury law office",
+          "title": "Carter Injury Law Rollover Accident Legal Team Tampa",
+          "caption": "Carter Injury Law Rollover Accident Legal Team Tampa",
+          "description": "Carter Injury Law focuses exclusively on representing injured Floridians after catastrophic motor vehicle and rollover crashes from its Tampa and Largo Florida offices."
+        },
+        {
+          "sequence": 10,
+          "id": "rollover-tampa-direct-attorney",
+          "component": "WhyChooseUsSection",
+          "section": "Why Choose Carter Injury Law",
+          "fileName": "direct-attorney-consultation-tampa-rollover-claims.webp",
+          "filePath": "/assets/seo-service/rollover-accident-lawyer-tampa/direct-attorney-consultation-tampa-rollover-claims.webp",
+          "altText": "Attorney David Carter speaking directly with Tampa clients at his office desk about a serious rollover injury claim",
+          "title": "Direct Attorney Consultation Tampa Rollover Claims FL",
+          "caption": "Direct Attorney Consultation Tampa Rollover Claims FL",
+          "description": "Carter Injury Law provides direct personal injury attorney communication, selective caseloads, forensic vehicle inspections, and Hillsborough County courtroom readiness."
+        }
+      ]
+    },
+    "rideshare-accident-lawyer-tampa": {
+      "folderSlug": "rideshare-accident-lawyer-tampa",
+      "location": "Tampa, FL",
+      "topic": "Rideshare Accident Lawyer",
+      "totalImages": 11,
+      "images": [
+        {
+          "sequence": 1,
+          "id": "rideshare-tampa-hero-banner",
+          "component": "HeroHeader",
+          "section": "Hero Banner",
+          "fileName": "tampa-rideshare-accident-lawyer-downtown-skyline-fl.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-rideshare-accident-lawyer-downtown-skyline-fl.webp",
+          "altText": "Downtown Tampa Florida skyline banner representing Carter Injury Law representation for Uber and Lyft crash victims",
+          "title": "Tampa Rideshare Accident Lawyer Downtown Skyline View",
+          "caption": "Tampa Rideshare Accident Lawyer Downtown Skyline View",
+          "description": "Carter Injury Law represents injured Tampa passengers, motorists, and pedestrians in Uber and Lyft rideshare crashes, securing digital trip data and pursuing full compensation."
+        },
+        {
+          "sequence": 2,
+          "id": "rideshare-tampa-david-carter",
+          "component": "HeroHeader",
+          "section": "Hero Portrait",
+          "fileName": "david-carter-tampa-florida-rideshare-crash-attorney.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/david-carter-tampa-florida-rideshare-crash-attorney.webp",
+          "altText": "Portrait of attorney David Carter of Carter Injury Law representing injured Uber and Lyft crash victims across Tampa",
+          "title": "David Carter Tampa Florida Rideshare Crash Attorney",
+          "caption": "David Carter Tampa Florida Rideshare Crash Attorney",
+          "description": "Founding attorney David Carter holds Florida Bar Number 120889 and represents Tampa Uber and Lyft crash victims directly in complex rideshare coverage disputes and injury claims."
+        },
+        {
+          "sequence": 3,
+          "id": "rideshare-tampa-commercial-pickup",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Commercial Pickups",
+          "fileName": "tampa-commercial-corridor-rideshare-pickup-maneuver.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-commercial-corridor-rideshare-pickup-maneuver.webp",
+          "altText": "SUV making an abrupt lane maneuver near a busy palm-lined Tampa commercial storefront and pedestrian crosswalk area",
+          "title": "Tampa Commercial Corridor Rideshare Pickup Maneuvers",
+          "caption": "Tampa Commercial Corridor Rideshare Pickup Maneuvers",
+          "description": "Last-minute rideshare lane changes and sudden pickup turns near crowded Tampa retail centers and restaurants leave nearby motorists little time to brake and trigger crashes."
+        },
+        {
+          "sequence": 4,
+          "id": "rideshare-tampa-app-distraction",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - App Distraction",
+          "fileName": "tampa-rideshare-driver-app-navigation-distraction-fl.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-rideshare-driver-app-navigation-distraction-fl.webp",
+          "altText": "Rideshare driver looking down at a smartphone navigation screen while approaching red traffic signals in downtown Tampa",
+          "title": "Tampa Rideshare Driver App Navigation Distraction FL",
+          "caption": "Tampa Rideshare Driver App Navigation Distraction FL",
+          "description": "Rideshare drivers checking smartphone screens for ride pings, route changes, and passenger messages risk rear-end collisions at complex Tampa intersections and busy junctions."
+        },
+        {
+          "sequence": 5,
+          "id": "rideshare-tampa-curbside-loading",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Curbside Loading",
+          "fileName": "tampa-curbside-rideshare-loading-bike-lane-hazards.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-curbside-rideshare-loading-bike-lane-hazards.webp",
+          "altText": "Sedan stopped along a palm-lined Tampa street opening a passenger door directly into a bike lane near an oncoming rider",
+          "title": "Tampa Curbside Rideshare Loading Bike Lane Hazards FL",
+          "caption": "Tampa Curbside Rideshare Loading Bike Lane Hazards FL",
+          "description": "Stopping in active travel lanes, bike lanes, or no-standing zones for rideshare passenger loading blocks sightlines and exposes exiting passengers and cyclists to serious harm."
+        },
+        {
+          "sequence": 6,
+          "id": "rideshare-tampa-driver-fatigue",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Driver Fatigue",
+          "fileName": "tampa-late-night-interstate-rideshare-driver-fatigue.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-late-night-interstate-rideshare-driver-fatigue.webp",
+          "altText": "Late-night high-speed traffic moving along Interstate 275 and Interstate 4 near Tampa International Airport and downtown",
+          "title": "Tampa Late-Night Interstate Rideshare Driver Fatigue",
+          "caption": "Tampa Late-Night Interstate Rideshare Driver Fatigue",
+          "description": "Consecutive Uber and Lyft driving shifts impair driver reaction times on high-speed Tampa corridors like Interstate 275 and Interstate 4 during peak weekend and late-night hours."
+        },
+        {
+          "sequence": 7,
+          "id": "rideshare-tampa-sudden-braking",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Sudden Braking",
+          "fileName": "tampa-venue-rideshare-sudden-braking-traffic-hazards.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-venue-rideshare-sudden-braking-traffic-hazards.webp",
+          "altText": "Dark rideshare sedan illuminating bright brake lights during evening congestion along a palm-lined Tampa corridor",
+          "title": "Tampa Venue Rideshare Sudden Braking Traffic Hazards",
+          "caption": "Tampa Venue Rideshare Sudden Braking Traffic Hazards",
+          "description": "Abrupt braking by distracted Uber and Lyft drivers near Tampa International Airport, Channelside, hotels, and Ybor City leaves trailing motorists unable to stop safely in time."
+        },
+        {
+          "sequence": 8,
+          "id": "rideshare-tampa-failure-to-yield",
+          "component": "CommonCausesSection",
+          "section": "Common Causes - Failure to Yield",
+          "fileName": "tampa-rideshare-failure-to-yield-reentering-traffic.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-rideshare-failure-to-yield-reentering-traffic.webp",
+          "altText": "Black rideshare sedan pulling swiftly from a palm-lined Tampa curb back into active adjacent traffic lanes at dusk",
+          "title": "Tampa Rideshare Failure to Yield Reentering Traffic",
+          "caption": "Tampa Rideshare Failure to Yield Reentering Traffic",
+          "description": "Rideshare drivers rushing to accept their next fare after passenger drop-offs frequently reenter moving Tampa traffic without yielding, causing dangerous sideswipe collisions."
+        },
+        {
+          "sequence": 9,
+          "id": "rideshare-tampa-digital-evidence",
+          "component": "WhyRightLawyerSection",
+          "section": "Why Legal Representation",
+          "fileName": "tampa-rideshare-digital-app-logs-insurance-evidence.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/tampa-rideshare-digital-app-logs-insurance-evidence.webp",
+          "altText": "Tampa rideshare driver using a smartphone alongside visual overlays of call logs, GPS location data, and traffic footage",
+          "title": "Tampa Rideshare Digital App Logs Insurance Evidence",
+          "caption": "Tampa Rideshare Digital App Logs Insurance Evidence",
+          "description": "Securing Uber and Lyft app login timestamps, GPS route telemetry, dispatch records, and traffic camera video proves commercial coverage status and counters insurer claim delays."
+        },
+        {
+          "sequence": 10,
+          "id": "rideshare-tampa-legal-team",
+          "component": "DedicatedCounselSection",
+          "section": "Dedicated Legal Counsel",
+          "fileName": "carter-injury-law-rideshare-legal-team-tampa-florida.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/carter-injury-law-rideshare-legal-team-tampa-florida.webp",
+          "altText": "Attorney David Carter and the Carter Injury Law legal team inside their Tampa personal injury law office lobby",
+          "title": "Carter Injury Law Rideshare Legal Team Tampa Florida",
+          "caption": "Carter Injury Law Rideshare Legal Team Tampa Florida",
+          "description": "Carter Injury Law has helped over 10,000 personal injury clients across Florida navigate complex insurance disputes and provides direct access to founding attorney David Carter."
+        },
+        {
+          "sequence": 11,
+          "id": "rideshare-tampa-direct-attorney",
+          "component": "WhyChooseUsSection",
+          "section": "Why Choose Carter Injury Law",
+          "fileName": "direct-attorney-access-tampa-rideshare-crash-claims.webp",
+          "filePath": "/assets/seo-service/rideshare-accident-lawyer-tampa/direct-attorney-access-tampa-rideshare-crash-claims.webp",
+          "altText": "Attorney David Carter meeting directly with injured Tampa clients at his office desk to discuss rideshare claim options",
+          "title": "Direct Attorney Access Tampa Rideshare Crash Claims",
+          "caption": "Direct Attorney Access Tampa Rideshare Crash Claims",
+          "description": "Tampa rideshare crash victims work directly with attorney David Carter on a contingency fee basis with immediate app data preservation and trial-ready claim preparation."
         }
       ]
     }

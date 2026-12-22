@@ -11,7 +11,17 @@ const INITIAL_STATE = {
 };
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
-const PHONE_REGEX = /^[+]*[(]{0,1}[0-9]{1,4}[)]{0,1}[-\s./0-9]*$/;
+const PHONE_REGEX = /^\+?[\d\s().-]+$/;
+
+const hasBalancedParens = (value) => {
+  let depth = 0;
+  for (const ch of value) {
+    if (ch === "(") depth += 1;
+    if (ch === ")") depth -= 1;
+    if (depth < 0 || depth > 1) return false;
+  }
+  return depth === 0;
+};
 
 const validate = (values) => {
   const errors = {};
@@ -24,6 +34,7 @@ const validate = (values) => {
     errors.phone = "Phone number is required!";
   } else if (
     !PHONE_REGEX.test(phoneTrimmed) ||
+    !hasBalancedParens(phoneTrimmed) ||
     phoneDigits.length < 10 ||
     phoneDigits.length > 15
   ) {

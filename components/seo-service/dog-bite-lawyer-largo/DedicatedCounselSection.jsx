@@ -42,7 +42,7 @@ const DedicatedCounselSection = () => {
                 title={teamImg.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 48vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
             </div>
           </div>
