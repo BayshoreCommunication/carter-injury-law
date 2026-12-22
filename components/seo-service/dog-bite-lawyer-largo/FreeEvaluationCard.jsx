@@ -177,13 +177,13 @@ const FreeEvaluationCard = ({ className = "" }) => {
                   }
                   className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                     formErrors.name ? "border-primary" : "border-gray-200"
-                  } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
+                  } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
                 />
                 {formErrors.name && (
                   <p
                     id={`${formId}-name-error`}
                     role="alert"
-                    className="text-primary text-[10px] mt-0.5 font-medium"
+                    className="text-primary text-xs mt-1 font-medium"
                   >
                     {formErrors.name}
                   </p>
@@ -212,13 +212,13 @@ const FreeEvaluationCard = ({ className = "" }) => {
                   }
                   className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                     formErrors.phone ? "border-primary" : "border-gray-200"
-                  } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
+                  } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
                 />
                 {formErrors.phone && (
                   <p
                     id={`${formId}-phone-error`}
                     role="alert"
-                    className="text-primary text-[10px] mt-0.5 font-medium"
+                    className="text-primary text-xs mt-1 font-medium"
                   >
                     {formErrors.phone}
                   </p>
@@ -248,13 +248,13 @@ const FreeEvaluationCard = ({ className = "" }) => {
                 }
                 className={`w-full pl-10 pr-3 py-2.5 bg-white border ${
                   formErrors.email ? "border-primary" : "border-gray-200"
-                } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
+                } rounded-xl text-secondary text-xs sm:text-sm placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-200`}
               />
               {formErrors.email && (
                 <p
                   id={`${formId}-email-error`}
                   role="alert"
-                  className="text-primary text-[10px] mt-0.5 font-medium"
+                  className="text-primary text-xs mt-1 font-medium"
                 >
                   {formErrors.email}
                 </p>

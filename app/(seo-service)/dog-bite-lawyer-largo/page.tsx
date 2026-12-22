@@ -205,23 +205,38 @@ export default function DogBiteLawyerLargoPage() {
       <HeroHeader />
       <CommonCausesSection />
       <WhyRightLawyerSection />
-      <CallToAction />
+      <CallToAction
+        phoneDisplay="(727) 955-1922"
+        phoneHref="tel:+17279551922"
+      />
       <LiabilityLawsSection />
       <AccountableOutcomesSection />
       <MistakesSection />
-      <CallToAction />
+      <CallToAction
+        phoneDisplay="(727) 955-1922"
+        phoneHref="tel:+17279551922"
+      />
       <DedicatedCounselSection />
       <EstablishedLegalProcessSection />
       <JusticeSecuredSection />
-      <CallToAction />
+      <CallToAction
+        phoneDisplay="(727) 955-1922"
+        phoneHref="tel:+17279551922"
+      />
       <WhyChooseUsSection />
       <CompensationTypesSection />
       <CasesWeHandleSection />
-      <CallToAction />
+      <CallToAction
+        phoneDisplay="(727) 955-1922"
+        phoneHref="tel:+17279551922"
+      />
       <LargoOfficeSection />
       <TestimonialsSection />
       <StatuteOfLimitationsSection />
-      <CallToAction />
+      <CallToAction
+        phoneDisplay="(727) 955-1922"
+        phoneHref="tel:+17279551922"
+      />
       <FinalCTASection />
       <FAQSection />
     </main>

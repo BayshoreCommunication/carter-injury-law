@@ -2,7 +2,10 @@ import SectionLayout from "./SectionLayout";
 import { IoCall } from "react-icons/io5";
 import ScrollMotionEffect from "../motion/ScrollMotionEffect";
 
-const CallToAction = () => {
+const CallToAction = ({
+  phoneDisplay = "(813) 922-0228",
+  phoneHref = "tel:+18139220228",
+}) => {
   return (
     <section
       className="w-full"
@@ -25,11 +28,11 @@ const CallToAction = () => {
           <div className="w-fit">
             <ScrollMotionEffect effect="fade-left" duration="2000">
               <a
-                href="tel:+18139220228"
+                href={phoneHref}
                 className="flex items-center gap-3 px-3 lg:px-8 py-2 lg:py-4 rounded-xl lg:rounded-[20px] border-2 md:border-3 lg:border-4 border-[#000000] bg-white text-black text-xl lg:text-xl xl:text-2xl hover:scale-105 transition duration-500"
               >
                 <IoCall color="#CE2523" size="30" aria-hidden="true" />
-                <span className="font-semibold">(813) 922-0228</span>
+                <span className="font-semibold">{phoneDisplay}</span>
               </a>
             </ScrollMotionEffect>
           </div>
